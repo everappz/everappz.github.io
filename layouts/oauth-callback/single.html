@@ -5,13 +5,20 @@
 <meta charset="utf-8">
 <title>Redirecting...</title>
 <script>
-// URL pattern: /auth/{service}/{appId}/callback
+// Default URL pattern: /auth/{service}/{appId}/callback
 // Builds custom scheme: {service}-{appId}://callback?...
-var parts = window.location.pathname.split('/').filter(Boolean);
-var service = parts[1];
-var appId = parts[2];
-if (service && appId) {
-    window.location.href = service + '-' + appId + '://callback' + window.location.search;
+// A page can set `callback_scheme` in front matter to use a fixed scheme instead.
+var scheme = {{ .Params.callback_scheme | default "" }};
+if (!scheme) {
+    var parts = window.location.pathname.split('/').filter(Boolean);
+    var service = parts[1];
+    var appId = parts[2];
+    if (service && appId) {
+        scheme = service + '-' + appId;
+    }
+}
+if (scheme) {
+    window.location.href = scheme + '://callback' + window.location.search;
 }
 </script>
 </head>
