@@ -1,5 +1,115 @@
 [
   {
+    "country": "us",
+    "id": "14834503714",
+    "author": "Truismed",
+    "rating": 1,
+    "title": "What a Rip-Off! The Pro version has LESS Features than the Non-Pro Version",
+    "content": "What a Rip-Off! The Pro version has LESS features than the Non-Pro version.",
+    "date": "2026-11-25T14:38:21-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "vn",
+    "id": "14827158441",
+    "author": "chillwithtiger",
+    "rating": 5,
+    "title": "Good app",
+    "content": "App thích hợp với những người vừa nghe nhạc lossless vừa nghe audiobook như mình. Xài tiện lợi vì vừa có kết nối với Google Drive và NAS thông qua SMB & WebDAV.",
+    "date": "2026-11-23T20:11:50-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "us",
+    "id": "14825875862",
+    "author": "Bamabev",
+    "rating": 2,
+    "title": "Promising app, unresponsive support",
+    "content": "I tried the free version then purchased the Pro version to migrate a large music library with 50+ playlists from another player. I’ve run into several issues, including duplicate album names and M3U playlist import failures when folder or file names contain commas or UTF-8 characters. The songs are present in the library but playlist import fails. \n\nI’ve spent hours troubleshooting these issues myself and have sent 3 emails to support - one more than 3 weeks ago. To date I have received no acknowledgment or response.",
+    "date": "2026-11-23T12:20:47-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "gb",
+    "id": "14796818356",
+    "author": "B0vine Entertainment",
+    "rating": 5,
+    "title": "Excellent",
+    "content": "I can’t compare this app to others because I haven’t used any others. This app has everything I want from a music player and I have no complaints. 5/5.",
+    "date": "2026-11-16T00:24:49-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "de",
+    "id": "14742749769",
+    "author": "Gio.2A",
+    "rating": 3,
+    "title": "Sehr schöne Musikapp, Seltenheit für iOS",
+    "content": "Ich bin ein Ex-Androidler und bin anscheinend was Mediaapps angeht ziemlich verwöhnt.\nMein Suche nach einer Musik-App mit einer veranschaulichen Übersicht (ja das ist Geschmackssache) der mediathek, welche Selbsterstellte Flac Dateien, direkt auf den Handy gespeichert, anzeigt und verwaltet, ist höchst selten geworden. Als Vorbild könnte man iTunes nehmen, das ist aber leider Schnee von gestern und die Moderne legt alles aufs streamen aus. Daher ist diese App schon ein Nieschenprodukt. Allerdings ist an der Offline Ordner Funktion und beim scannen der Ordner scheinbar noch einiges zu optimieren, da ich hier nur Probleme habe. Offline Ordner werden elendig langsam synchronisiert und brechen zumeist kurz vor Schluss ab und fangen neu an. Und verlinkte Ordner werden trotz erfolgreichen scan nicht immer vollständig angezeigt",
+    "date": "2026-11-02T10:29:50-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "es",
+    "id": "14720700844",
+    "author": "GaizkaDC",
+    "rating": 1,
+    "title": "no funciona con librerías grandes",
+    "content": "Rendimiento deficiente e inestable: Los tiempos de carga son excesivamente lentos y la gestión de la biblioteca musical resulta disfuncional en el uso diario.\nFallo en funciones automáticas: La descarga automática de carátulas y metadatos de artistas no funciona de manera autónoma, exigiendo intervención manual continua para que la biblioteca sea navegable, lo cual no se corresponde con lo publicitado para una versión de pago.\nInutilizable en el coche (CarPlay): La lentitud de sincronización y carga hace que sea imposible acceder a los artistas y álbumes mientras conduzco. Si la librería tiene, digamos, 100 artistas, llegar a la \"D\" es tarea imposible porque no llega a cargar.",
+    "date": "2026-10-28T00:30:04-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "ca",
+    "id": "14716303579",
+    "author": "MarcLprof",
+    "rating": 1,
+    "title": "Des heures à me confronter à des paramètres mal définis",
+    "content": "Je n’ai jamais trouvé dans Evermusic Pro où définir l’emplacement du répertoire de la bibliothèque musicale de mon ordinateur",
+    "date": "2026-10-26T21:21:50-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "ca",
+    "id": "14700997751",
+    "author": "Bloblaw",
+    "rating": 1,
+    "title": "smb is still broken as of recent",
+    "content": "smb is still broken as of recent",
+    "date": "2026-10-23T05:19:48-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "au",
+    "id": "14691919911",
+    "author": "Ad73536393525",
+    "rating": 5,
+    "title": "The best music player on the App Store by far!!",
+    "content": "Big props to the dev - this app is amazing across many areas with much more functionality than the others all combined. And they are still putting out updates 👏👏",
+    "date": "2026-10-20T21:43:51-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "ru",
+    "id": "14690198258",
+    "author": "Evgeniiy1990 jackman",
+    "rating": 1,
+    "title": "В очередь с*+ины дети, в очередь!",
+    "content": "А кнопка \"воспроизвести позже\" как не работала так и не работает, уберите её тогда хоть, че она место зря занимает",
+    "date": "2026-10-20T10:41:28-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "ru",
+    "id": "14689402880",
+    "author": "Tenant25",
+    "rating": 1,
+    "title": "Баг",
+    "content": "После последнего обновления выскочил баг. Через 5-10мин проигрывания, музыка обрывается и останавливается.",
+    "date": "2026-10-20T06:45:24-07:00",
+    "version": "9.0"
+  },
+  {
     "country": "ca",
     "id": "14670705916",
     "author": "Bloblaw",

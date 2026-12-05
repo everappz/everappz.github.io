@@ -538,5 +538,55 @@
     "content": "Se cierra al abrir la app.",
     "date": "2026-09-22T08:00:06-07:00",
     "version": "7.6"
+  },
+  {
+    "country": "es",
+    "id": "14847231124",
+    "author": "gorguiano",
+    "rating": 5,
+    "title": "Reseña",
+    "content": "Es una aplicacion muy buena",
+    "date": "2026-11-28T15:55:06-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "es",
+    "id": "14831161748",
+    "author": "MarAlicante7",
+    "rating": 1,
+    "title": "Genera pausa al abrir una canción desde archivos",
+    "content": "Cada vez que abro una canción nueva a los 2 segundos ocurre una pausa y pareciera que el archivo de audio se vuelve a abrir.",
+    "date": "2026-11-24T19:32:02-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "es",
+    "id": "14726809423",
+    "author": "Simaneitor",
+    "rating": 1,
+    "title": "Dejo de funcionar",
+    "content": "Actualicé y aún así siguió sin funcionar, una pena por que para mí era indispensable",
+    "date": "2026-10-29T12:10:36-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "es",
+    "id": "14723717499",
+    "author": "BADZBASS23",
+    "rating": 5,
+    "title": "Funciona de lujo",
+    "content": "Es muy útil y te permite hacer mogollón de cosas.",
+    "date": "2026-10-28T17:26:42-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "es",
+    "id": "14704800476",
+    "author": "SAW2509",
+    "rating": 4,
+    "title": "Best player out there except for one thing",
+    "content": "It used to be perfect, good ui and ux, snappy and ad free, but they added a lot of ads although they’re limited to inapp banners and popups, no ads disturbing your music play, although you can find a free workaround for this (not just turning off your wifi). You can buy a lifetime product which is rare these days, so no need to pay for a subscription. Another bad thing is it’s IOS only, so if you buy it kinda locks you into apple ecosystem further, I mean, it’s hard for me to get used to other players with how good this one feels and looks. It also has native support for Last.fm if you like to track your listening, aswell as a vast library of other techy and nerdy features that I don’t use.",
+    "date": "2026-10-24T03:09:04-07:00",
+    "version": "7.7"
   }
 ]

@@ -18,5 +18,15 @@
     "content": "Al intentar adquirir y pagar el programa, la ventana de casi medio centímetro, impide ver que diferencia la demo de la final, que incluye o deja de incluir, y también oculta los botones de pago, mostrando exclusivamente el botón de pago mensual. Bien por tener opciones, mal por no mostrarlas. Tenemos pantallas cada vez mayores, pero se emperran en diseñarlas cada vez menores para no mostrar ni el contenido ni los botones de pago. Se quedan sin nada. Punto. Programa a borrar ya que no puedo comprarlo, ni ganas que tengo, con esos diseños absurdos.",
     "date": "2026-09-30T11:12:07-07:00",
     "version": "7.7"
+  },
+  {
+    "country": "es",
+    "id": "14738795180",
+    "author": "jose luis menendez",
+    "rating": 1,
+    "title": "Ventana fantasma",
+    "content": "Al cambiar de tamaño la ventana inicial, al cerrar el programa y volver a abrirlo se genera una ventana fantasma con ese tamaño recordado, pero sin contenido alguno y de color marrón. A la vez, vuelve a aparece la misma ventana de inicio original con su contenido y botones. Al cerrar cualquiera de las dos el programa se cierra. \nSigue siendo complicado visualizar los botones de pago, sin hacer scroll en la ventana de pago, que además tampoco incluye indicación alguna de existir más opciones de pago. Si existen, ¿porqué no mostrarlas de entrada sin tanta complicación? ¿Cuál es el beneficio de pantallas enormas si luego los botones y ventanas son de 0,50 cm cuadrados para ser más \"simples\"?",
+    "date": "2026-11-01T10:32:30-07:00",
+    "version": "7.8"
   }
 ]

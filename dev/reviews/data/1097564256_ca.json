@@ -528,5 +528,25 @@
     "content": "Doesn’t automatically play next song",
     "date": "2026-07-01T21:46:53-07:00",
     "version": "7.5"
+  },
+  {
+    "country": "ca",
+    "id": "14749927577",
+    "author": "C.V7",
+    "rating": 1,
+    "title": "Offline playlists locked behind paywall",
+    "content": "Why is there a max playlist limit for OFFLINE uses? There's no server or hosting costs for it.\n\nPurely greedy choices",
+    "date": "2026-11-04T06:23:01-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "ca",
+    "id": "14736050838",
+    "author": "Turanista",
+    "rating": 4,
+    "title": "Was amazing until IOS 27.2 update",
+    "content": "I absolutely happy with the sound quality of the Flacbox. I have a wide collection of hires music in wv, dsf and flac format. Sound FX was an absolute banger but the IOS 27.2 update crashed the app by disabling the Sound FX playback engine. Please release the bug fix as soon as possible, I’m a paid subscriber and want to keep using this player.",
+    "date": "2026-10-31T19:49:51-07:00",
+    "version": "7.8"
   }
 ]

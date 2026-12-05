@@ -88,5 +88,15 @@
     "content": "Impossible de charger la totalité des morceaux pour une lecture aléatoire. L’applie tronque systématiquement le chargement. Pourtant, les fichiers sont accessibles. Avec Media player de Microsoft je n’avais pas ce problème",
     "date": "2026-05-25T09:49:32-07:00",
     "version": "8.6"
+  },
+  {
+    "country": "fr",
+    "id": "14720521771",
+    "author": "Titeuf44",
+    "rating": 2,
+    "title": "Pas de passage de licence de l’iPhone vers MacBook",
+    "content": "Dommage que même avec le même compte iCloud, il est impossible de faire reconnaitre à l’application sur Mac l’achat pretium de mon iPhone",
+    "date": "2026-10-27T23:06:09-07:00",
+    "version": "9.0"
   }
 ]

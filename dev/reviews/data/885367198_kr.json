@@ -588,5 +588,65 @@
     "content": "드씨 파일 옮긴거 들으려고 방법 알아보다 비행기에서 썼던 이 앱 한번 써봤는데 원하는 기능 다있네요 진짜 너무 좋습니다 초심이라기엔 오래된 것 같지만 초심 잃지 않고 계속 쭉 이대로 해주셨으면 합니다 잘 이용하겠습니다",
     "date": "2026-10-15T13:37:33-07:00",
     "version": "8.9"
+  },
+  {
+    "country": "kr",
+    "id": "14853245270",
+    "author": "너내가만만해?",
+    "rating": 5,
+    "title": "오래오래 어플 유지해 주세요",
+    "content": "무료인데 이정도성능이라니 너무좋아요…..",
+    "date": "2026-11-30T03:37:55-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "kr",
+    "id": "14832180962",
+    "author": "엔하이픈사랑해🐱🐈‍⬛🐶🐧🦊🐤",
+    "rating": 1,
+    "title": "와진짜쓰레기앱",
+    "content": "처음에 깔고나서 6개월정도 잘쓰고 있었는데 갑자기 오늘 새로운 노래 다운받아서 쓸려니까 icloud 계정도 연결끊겨 있고 다시연결할라 해도 오류 났나면서 되지도 않고 진짜 시간만 버림\n지웟다가 다시해도 절대 안됨 어이없음\nㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗㅗ",
+    "date": "2026-11-25T02:46:19-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "kr",
+    "id": "14827698415",
+    "author": "잼king",
+    "rating": 4,
+    "title": "호환성",
+    "content": "다 좋은데 애플워치에도 다운받아 핸드폰에 등록한 음악을 들을수있으면 좋겠어요!",
+    "date": "2026-11-24T00:09:14-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "kr",
+    "id": "14717859910",
+    "author": "SlLVERHAND",
+    "rating": 1,
+    "title": "NEEDS A ROLLBACK",
+    "content": "Oh my GOD can you just STOP it with the pointless updates? The app was already perfect like 3 years ago. I get that you're just trying to improve the app, but it causes far more problems than it solves. The settings menu has been shifted around so much and it's extremely confusing for people that have been using the app for years. Worst of all, all these new gimmicky animations and UI tweaks are causing serious stability issues. I can't even scroll through the settings without the it geeking out and skipping frames. Two days ago, the app just crashed out of nowhere during background playback. When I reopened it, all the songs in my library were duplicated and my personalization settings were reset. How the hell does this even happen? The old, simple UI did not look tacky at all, please stop trying to make your app look like apple music or spotify, it doesn't need to.\n\nLastly, 2 \"features\" that absolutely HAVE to be removed or disable-able in settings:\n\n1. Screen snapping back to the currently playing song when scrolling through playback queue. Why is this even a thing? If the user purposely scrolled all the way down to where they are, they did it for a reason. They didn't ask to be redirected to the currently playing song. I can't believe this issue hasn't been addressed all these years.\n\n2. The menu bar automatically collapsing. This is a more recent addition, and frankly it's quite annoying having to do another gesture every single time you want to access the menu after scrolling down. Sure, some people may prefer the minimalistic look. But there's a reason every single PC OS has a static taskbar as the default option. Also, I believe this is one of the main contributors to the stability issues. Please make Evermusic great again. \n\nThank you for reading this far.",
+    "date": "2026-10-27T07:10:29-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "kr",
+    "id": "14703340579",
+    "author": "키리타니",
+    "rating": 1,
+    "title": "버그가 너무 많음",
+    "content": "유튜브 커버곡들 모아서 들을려고 하나하나 다운받아서 플리에 저장함. 6-7개 정도 받은다음 틀었는데 플리 순서대로 나오지도 않고 랜덤재생하면 한두곡은 아예 재생도 안되고 클릭도 안됨.. 진짜 뭐하자는 건지 모르겠다 애초에 버그 고칠 의향 없으면 업데이트라도 하질 말던가 기능 추가하고 유료화하기 전에 기본적인 버그부터 고치세요 그런 마음가짐으로 앱 만들면 누가 유료버전 사고, 누가 시간 들여서 이 앱 씁니까? 몇시간동안 유튜브 음원 추출하고 파일에 저장하고 에버뮤직에 올린 수고를 봐서 어떻게 써보긴 할건데, 이런 말도 안되는 버그가 반복되면 그냥 다른 유료 앱으로 갈아탐..",
+    "date": "2026-10-23T17:34:55-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "kr",
+    "id": "14700994421",
+    "author": "Govaniii",
+    "rating": 1,
+    "title": "어떤건 재생이 되고 어떤건 아예 추가가 안됨",
+    "content": "다 똑같은 mp3이고 아이폰기기에 있는 파일들인데 왜 이러는지 모르겠음",
+    "date": "2026-10-23T05:18:48-07:00",
+    "version": "9.0"
   }
 ]

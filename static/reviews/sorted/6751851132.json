@@ -1,5 +1,45 @@
 [
   {
+    "country": "ua",
+    "id": "14801603417",
+    "author": "Artem Delta",
+    "rating": 3,
+    "title": "Good app, but error with SMB",
+    "content": "I sharing a folder from iPhone to iPad trough SMB to view and edit my files from iPad without cluttering my low iPad storage. I set up login and password, turned on access to local network, started to share, connected on iPad trough Files's Connect to server function, entered full SMB adress that is showed in Everdisk, chosen Registered user and entered username and password, but Files showed an error «Socket is not connected». Also tried downloading Everdisk on iPad and connecting through Devices section, but Everdisk showed an error -4. I'm a free user. Please make an update fixing this error.",
+    "date": "2026-11-17T06:00:11-07:00",
+    "version": "1.4"
+  },
+  {
+    "country": "th",
+    "id": "14784414781",
+    "author": "GoLfWRC",
+    "rating": 4,
+    "title": "Almost Perfect",
+    "content": "Client cannot be connected again after disconnecting in the same server session via SMB protocol. MacOS client is even worse that once connected then it cannot be disconnected from a server although this app is closed. I will pay to support this app when SMB server is stable.",
+    "date": "2026-11-12T23:38:17-07:00",
+    "version": "1.4"
+  },
+  {
+    "country": "cl",
+    "id": "14760040083",
+    "author": "Sanchezz@",
+    "rating": 5,
+    "title": "Excelente aplicacion",
+    "content": "Excelente app muy util gracias a los desarrolladores🤝🏻🤩",
+    "date": "2026-11-06T19:32:35-07:00",
+    "version": "1.4"
+  },
+  {
+    "country": "ru",
+    "id": "14710543984",
+    "author": "Андрей 913",
+    "rating": 3,
+    "title": "Не корректно работает",
+    "content": "Загружает на SMB server только 66 kb, не пойму почему!",
+    "date": "2026-10-25T10:50:47-07:00",
+    "version": "1.4"
+  },
+  {
     "country": "in",
     "id": "14623045504",
     "author": "ravi.kavaiya",

@@ -578,5 +578,35 @@
     "content": "Realmente bien hecha.",
     "date": "2026-08-06T08:47:26-07:00",
     "version": "8.8"
+  },
+  {
+    "country": "es",
+    "id": "14850391644",
+    "author": "Es muy buena, me gusta",
+    "rating": 5,
+    "title": "Me gusta es genial",
+    "content": "La mejor app para descargar y escuchar tu música preferida gracias seguir mejorando",
+    "date": "2026-11-29T09:58:58-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "es",
+    "id": "14826967296",
+    "author": "BgalloSan",
+    "rating": 1,
+    "title": "No reproduce las canciones",
+    "content": "No funciona la reproducción de mi playlist se ha buggeado la app",
+    "date": "2026-11-23T18:55:58-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "es",
+    "id": "14729559869",
+    "author": "TON125",
+    "rating": 1,
+    "title": "Was good before the update",
+    "content": "It was good. Now came the update and many songs are double in my app. Very annoying.",
+    "date": "2026-10-30T06:09:35-07:00",
+    "version": "9.0"
   }
 ]

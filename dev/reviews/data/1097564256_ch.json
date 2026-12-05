@@ -278,5 +278,15 @@
     "content": "The Proton Implementation just doesn‘t work.",
     "date": "2026-06-16T06:37:46-07:00",
     "version": "7.5"
+  },
+  {
+    "country": "ch",
+    "id": "14688536531",
+    "author": "Von Parking",
+    "rating": 2,
+    "title": "Sloppy playback with SMB",
+    "content": "I downloaded this app to stream my CD rips from my computer to my ipad, sadly the app tells you directly that the audio is played at 880kbps, which is lossy if i wanted lossy audio i could just listen to spotify, but most importantly the last two seconds of every track is being cut and muted making album playback a pain, the transitions between tracks are simply ruined",
+    "date": "2026-10-20T01:44:09-07:00",
+    "version": "7.7"
   }
 ]

@@ -568,5 +568,15 @@
     "content": "Depuis la mise à jour, c’est le bazar sur CarPlay 😡\nLe tri des morceaux ne fonctionne plus correctement non plus  !!!",
     "date": "2026-10-03T00:10:49-07:00",
     "version": "7.7"
+  },
+  {
+    "country": "fr",
+    "id": "14780204461",
+    "author": "Gérald13300",
+    "rating": 1,
+    "title": "Mise à jour non fonctionnelle !!",
+    "content": "Avant la mise à jour, application tournait à merveille…\nAprès la dernière mise à jour, l’ouverture de certains morceaux fait carrément planter l’application qui se ferme soudainement. La mise en route de la lecture à partir de CarPlay, et aussi devenu un vrai calvaire.\nIl est urgent de corriger ces erreurs",
+    "date": "2026-11-11T21:21:44-07:00",
+    "version": "7.8"
   }
 ]

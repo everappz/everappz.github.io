@@ -208,5 +208,25 @@
     "content": "smb is broken as of recent",
     "date": "2026-10-15T12:22:23-07:00",
     "version": "8.9"
+  },
+  {
+    "country": "ca",
+    "id": "14716303579",
+    "author": "MarcLprof",
+    "rating": 1,
+    "title": "Des heures à me confronter à des paramètres mal définis",
+    "content": "Je n’ai jamais trouvé dans Evermusic Pro où définir l’emplacement du répertoire de la bibliothèque musicale de mon ordinateur",
+    "date": "2026-10-26T21:21:50-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "ca",
+    "id": "14700997751",
+    "author": "Bloblaw",
+    "rating": 1,
+    "title": "smb is still broken as of recent",
+    "content": "smb is still broken as of recent",
+    "date": "2026-10-23T05:19:48-07:00",
+    "version": "9.0"
   }
 ]

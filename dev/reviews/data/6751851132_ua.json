@@ -1,0 +1,12 @@
+[
+  {
+    "country": "ua",
+    "id": "14801603417",
+    "author": "Artem Delta",
+    "rating": 3,
+    "title": "Good app, but error with SMB",
+    "content": "I sharing a folder from iPhone to iPad trough SMB to view and edit my files from iPad without cluttering my low iPad storage. I set up login and password, turned on access to local network, started to share, connected on iPad trough Files's Connect to server function, entered full SMB adress that is showed in Everdisk, chosen Registered user and entered username and password, but Files showed an error «Socket is not connected». Also tried downloading Everdisk on iPad and connecting through Devices section, but Everdisk showed an error -4. I'm a free user. Please make an update fixing this error.",
+    "date": "2026-11-17T06:00:11-07:00",
+    "version": "1.4"
+  }
+]

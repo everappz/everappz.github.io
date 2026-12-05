@@ -1,0 +1,12 @@
+[
+  {
+    "country": "th",
+    "id": "14784414781",
+    "author": "GoLfWRC",
+    "rating": 4,
+    "title": "Almost Perfect",
+    "content": "Client cannot be connected again after disconnecting in the same server session via SMB protocol. MacOS client is even worse that once connected then it cannot be disconnected from a server although this app is closed. I will pay to support this app when SMB server is stable.",
+    "date": "2026-11-12T23:38:17-07:00",
+    "version": "1.4"
+  }
+]

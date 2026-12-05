@@ -718,5 +718,75 @@
     "content": "All three ‘Ever…’ players have the same recurring bug: when you start listening to an album, the MP3 files don’t start from the beginning but from wherever you supposedly pressed the ‘Stop’ button previously. This ‘feature’ is absolutely annoying, and they haven’t fixed it since at least 2021.\nAlso, they changed the interface having made it awkward.",
     "date": "2026-10-04T16:16:38-07:00",
     "version": "8.9"
+  },
+  {
+    "country": "jp",
+    "id": "14822610658",
+    "author": "もく(4)",
+    "rating": 5,
+    "title": "神アプリ",
+    "content": "Windows11機から、iPhoneに音楽移すのに丁度いい。広告はまあ仕方ない。しかもオフラインで聴けるのも嬉しいです！",
+    "date": "2026-11-22T16:15:38-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "jp",
+    "id": "14754309596",
+    "author": "中止。全部。",
+    "rating": 1,
+    "title": "2週間くらい前まではめちゃくちゃ使いやすかったのに",
+    "content": "ある時からファイルを二重読み込みするようになり、プレイリストに同じ曲が2つずつ並ぶようになってしまった。煩わしいので一度消してもう一度インストールしたら、ファイルごと全て消えており、300曲以上が無くなってしまった。アンインストール以降は私の責任だが、非常にストレスを被った。",
+    "date": "2026-11-05T08:34:09-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "jp",
+    "id": "14744860136",
+    "author": "Öoo öoo",
+    "rating": 1,
+    "title": "アプリのクラッシュについて",
+    "content": "曲の再生中にCPU使用率が上昇することによってアプリがクラッシュし、曲の再生ができなくなる。速やかに修正してほしい。",
+    "date": "2026-11-03T00:20:34-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "jp",
+    "id": "14723551666",
+    "author": "まじで。。",
+    "rating": 1,
+    "title": "さいあく",
+    "content": "iPhoneをアップデートしたら\n突然オフライン再生できなくなった",
+    "date": "2026-10-28T16:22:52-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "jp",
+    "id": "14717122526",
+    "author": "ENGLISH_ACB",
+    "rating": 1,
+    "title": "音声の消失について",
+    "content": "音声入れてもある日突然全て聞けなくなるの勘弁してくれ、1度や2度ではなく、何度も起こっています。アップデートよろしくお願いします",
+    "date": "2026-10-27T03:26:56-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "jp",
+    "id": "14716755785",
+    "author": "──┤",
+    "rating": 5,
+    "title": "音量の正規化以外はいい感じ",
+    "content": "オフライン、Carplayで使ってます。曲を追加するときはオンラインでの追加ですが、とても楽です。\n設定の音量の正規化ですが、曲の出だしに一瞬ですが正規化されずに出力されてしまうのが残念です",
+    "date": "2026-10-27T00:57:02-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "jp",
+    "id": "14711625604",
+    "author": "茶々さまラブ",
+    "rating": 5,
+    "title": "ネット断ちの強い味方",
+    "content": "ややクセのあるアプリで操作に慣れるまで手間取るが、使いこなせるようになると凄く重宝する。オンライン環境ではドロップボックスと連携出来るので、事前にドロップボックスに収集したmp3ファイルを入れたフォルダを用意しておき、それらにアクセスした時に曲ごとにダウンロードとプレイリストへの追加をおこなうのがオススメ。\n常時オンラインに繋がなくてはいけないアプリではないので、オフライン時は不要な通知に悩まされずに音楽を楽しめる。",
+    "date": "2026-10-25T16:53:36-07:00",
+    "version": "9.0"
   }
 ]

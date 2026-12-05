@@ -1,5 +1,35 @@
 [
   {
+    "country": "it",
+    "id": "14828253331",
+    "author": "Lucas64@",
+    "rating": 5,
+    "title": "Aronne",
+    "content": "Ottima applicazione consigliata",
+    "date": "2026-11-24T03:49:32-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "es",
+    "id": "14738795180",
+    "author": "jose luis menendez",
+    "rating": 1,
+    "title": "Ventana fantasma",
+    "content": "Al cambiar de tamaño la ventana inicial, al cerrar el programa y volver a abrirlo se genera una ventana fantasma con ese tamaño recordado, pero sin contenido alguno y de color marrón. A la vez, vuelve a aparece la misma ventana de inicio original con su contenido y botones. Al cerrar cualquiera de las dos el programa se cierra. \nSigue siendo complicado visualizar los botones de pago, sin hacer scroll en la ventana de pago, que además tampoco incluye indicación alguna de existir más opciones de pago. Si existen, ¿porqué no mostrarlas de entrada sin tanta complicación? ¿Cuál es el beneficio de pantallas enormas si luego los botones y ventanas son de 0,50 cm cuadrados para ser más \"simples\"?",
+    "date": "2026-11-01T10:32:30-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "us",
+    "id": "14722064462",
+    "author": "Cybersco",
+    "rating": 1,
+    "title": "Look elsewhere for quality music app",
+    "content": "I’ve had enough of this money-grabbing dev. Look elsewhere if you want a quality app from a trustworthy developer.",
+    "date": "2026-10-28T08:08:00-07:00",
+    "version": "7.8"
+  },
+  {
     "country": "cz",
     "id": "14657925524",
     "author": "iRecycler",

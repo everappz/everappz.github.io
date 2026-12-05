@@ -288,5 +288,15 @@
     "content": "So far, quite ok, please support more file types, e.g. wma format.",
     "date": "2015-02-01T09:07:31-07:00",
     "version": "1.5"
+  },
+  {
+    "country": "my",
+    "id": "14685122692",
+    "author": "Browney1920",
+    "rating": 2,
+    "title": "Unable to play songs and files",
+    "content": "Recently i couldn’t play songs or files on this app, only a few were able to load. The others however, when i clicked it was just buggy. It would flash the file name for a few  seconds only and nothing will happen",
+    "date": "2026-10-19T04:34:56-07:00",
+    "version": "8.9"
   }
 ]

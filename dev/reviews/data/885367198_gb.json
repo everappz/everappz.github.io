@@ -658,5 +658,25 @@
     "content": "Like",
     "date": "2026-09-29T07:09:11-07:00",
     "version": "8.9"
+  },
+  {
+    "country": "gb",
+    "id": "14754409440",
+    "author": "ZaphodAndyRoo",
+    "rating": 2,
+    "title": "Needs work",
+    "content": "Tried connecting it to my Plex server. Won’t play FLAC files. \n\nTried giving it a direct link to my NAS drive - scanned it and made a very incomplete set of library entries. \n\nIt’s a good player but this connectivity needs working on",
+    "date": "2026-11-05T09:05:09-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "gb",
+    "id": "14723241444",
+    "author": "Rhrheheafrahadbwynabtjat",
+    "rating": 2,
+    "title": "Complicated an unreliable",
+    "content": "I literally bought the app so I could import playlists and songs from my NAS to my phone. Used to work kind of except the playlists would forever be syncing and not working. Tonight I try importing 3 songs direct. App says songs imported then nowhere to be found. Settings are far too complicated as is layout. Not for me. Deleting",
+    "date": "2026-10-28T14:26:06-07:00",
+    "version": "9.0"
   }
 ]

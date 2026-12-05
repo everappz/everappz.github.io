@@ -38,5 +38,15 @@
     "content": "All three ‘Ever…’ players have the same recurring bug: when you start listening to an album, the MP3 files don’t start from the beginning but from wherever you supposedly pressed the ‘Stop’ button previously. This ‘feature’ is absolutely annoying, and they haven’t fixed it since at least 2021.",
     "date": "2026-10-04T16:14:33-07:00",
     "version": "1.8"
+  },
+  {
+    "country": "jp",
+    "id": "14820095385",
+    "author": "闇・ダーク",
+    "rating": 1,
+    "title": "微妙（ライフタイムプランです）",
+    "content": "何故か指定した秒数スキップ出来る機能を連続で使用すると同じ部分を何度も再生する挙動になって、youtubeみたいな10秒スキップ連続で使えるあの当たり前ができない。\n\niPadOSもiOSも非常に使いにくい。\n\nyoutubeやその他のプラットフォームによくある下スワイプでメニューやさっき開いていた場所に戻るような機能がない。\n\nピクチャインピクチャが手動でしか起動できない。なにこれ。\n\nAI高解像度化などの機能も一切ない。\n\nflacboxとかevermusicとかと中身完全に同じなのは別にいいんだが、動画再生のために実装しましたみたいなUIとUXにしようというこだわりが全くないし、作り込みが甘い。\n\nよくこれで1万円のプラン用意できるな",
+    "date": "2026-11-22T02:39:45-07:00",
+    "version": "1.8"
   }
 ]

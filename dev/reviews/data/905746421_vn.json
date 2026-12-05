@@ -78,5 +78,15 @@
     "content": "Nghe hay xịn mà còn free.",
     "date": "2026-10-15T09:51:40.000Z",
     "version": null
+  },
+  {
+    "country": "vn",
+    "id": "14827158441",
+    "author": "chillwithtiger",
+    "rating": 5,
+    "title": "Good app",
+    "content": "App thích hợp với những người vừa nghe nhạc lossless vừa nghe audiobook như mình. Xài tiện lợi vì vừa có kết nối với Google Drive và NAS thông qua SMB & WebDAV.",
+    "date": "2026-11-23T20:11:50-07:00",
+    "version": "9.0"
   }
 ]

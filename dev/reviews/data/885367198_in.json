@@ -558,5 +558,15 @@
     "content": "Very glitch and buggy app i purchase lifetime subscription to get full benefits but what i get is bugs for example offline library not update automatically when adding new media on the linked folder , and some playlist i created not work offline despite that i chose offline mode… the player also very buggy the shuffle playing not work i must turn the repeat same song off manually every time i play my playlist , the settings are very confused and not clear.",
     "date": "2026-09-21T00:26:42-07:00",
     "version": "8.8"
+  },
+  {
+    "country": "in",
+    "id": "14726358080",
+    "author": "Rugjhf",
+    "rating": 5,
+    "title": "Removed add music from files in new update",
+    "content": "Bad update removed adding local music files from files manager",
+    "date": "2026-10-29T09:44:10-07:00",
+    "version": "9.0"
   }
 ]

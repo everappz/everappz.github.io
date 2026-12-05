@@ -578,5 +578,25 @@
     "content": "i have 80 gigs of music i listen to on my phone all thanks to this app.. this would be a 5 star review if the app didnt crash as much as it does.. but it only really happens when i transfer files to different folders. it used to crash before 80 gigs so its not because of that. and also i wish i could select files when i search a folder.. there would be like 100 files i wish i could select all but instead have to move one by one",
     "date": "2023-01-26T17:44:01-07:00",
     "version": "5.0"
+  },
+  {
+    "country": "us",
+    "id": "14834503714",
+    "author": "Truismed",
+    "rating": 1,
+    "title": "What a Rip-Off! The Pro version has LESS Features than the Non-Pro Version",
+    "content": "What a Rip-Off! The Pro version has LESS features than the Non-Pro version.",
+    "date": "2026-11-25T14:38:21-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "us",
+    "id": "14825875862",
+    "author": "Bamabev",
+    "rating": 2,
+    "title": "Promising app, unresponsive support",
+    "content": "I tried the free version then purchased the Pro version to migrate a large music library with 50+ playlists from another player. I’ve run into several issues, including duplicate album names and M3U playlist import failures when folder or file names contain commas or UTF-8 characters. The songs are present in the library but playlist import fails. \n\nI’ve spent hours troubleshooting these issues myself and have sent 3 emails to support - one more than 3 weeks ago. To date I have received no acknowledgment or response.",
+    "date": "2026-11-23T12:20:47-07:00",
+    "version": "9.0"
   }
 ]

@@ -698,5 +698,35 @@
     "content": "Von der Funktionsvielfalt und vom ansprechenden Design bin ich zwar überzeugt, doch leider ist die App sehr kompliziert und umständlich. Funktionen, welche man nutzen will, sind in den unmöglichsten Untermenüs versteckt oder gar nicht erst zu finden.",
     "date": "2026-09-28T03:20:47-07:00",
     "version": "7.6"
+  },
+  {
+    "country": "de",
+    "id": "14737038619",
+    "author": "Quantum69",
+    "rating": 1,
+    "title": "Offline Download not possible",
+    "content": "I bought this app for the offline download feature from my NAS, but it doesn't work. The app crashes after 5 seconds.",
+    "date": "2026-11-01T01:43:32-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "de",
+    "id": "14727213994",
+    "author": "Maxe704",
+    "rating": 5,
+    "title": "Top Player",
+    "content": "Ich habe meine gesamte Sammlung an Musik in meinen Dateien und verwende nur noch diesen Player. Equalizer ist auch vorhanden sodass ich den Sound noch besser für meine Kopfhörer tunen kann. Kann ich wärmstens empfehlen!",
+    "date": "2026-10-29T14:35:13-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "de",
+    "id": "14701099373",
+    "author": "Celal_kcc",
+    "rating": 2,
+    "title": "Mixed feelings",
+    "content": "I am using my NAS to stream music. Tried SMB, jellyfin and navidrome. The indexing is so slow, I could download the files instead of streaming. I got the premium App not knowing that a rescan of the library opens every file again, instead of incremental scanning. Even with Navidrome, which preindexes the music for clients like flacbox if I am not mistaken. I don‘t know what the „Background scanning“ is supposed to mean, because either it does not scan and read metadata when I switch to another app, or it‘s so slow that the difference is not noticeable. This was not worth 70€ (for me at least) It‘s a shame, because the player itself, looks and feel etc. are the best I could find. I tried a lot and this app is just the best. Two things that would make me very happy with this purchase: incremental syncing, major flaw imo and the ability to resize playlist images :)",
+    "date": "2026-10-23T05:49:27-07:00",
+    "version": "7.7"
   }
 ]

@@ -1,5 +1,55 @@
 [
   {
+    "country": "us",
+    "id": "14830950936",
+    "author": "Sjtaf",
+    "rating": 3,
+    "title": "Overwhelming!",
+    "content": "EverMusic has many, perhaps too many, options for not just playing music but getting music from one device to another. In my case, that’s getting Music from my Macintosh to me iOS devices. I consider myself a reasonably adept technology user, but I have found the user interface of EverMusic to be confusing with too many options available for moving moves from Mac to iPhones and iPads. It was as if the engineers took over the app to prove how many different ways this could be done when something simpler, like AirDrop, would suffice. For some reason, they don’t mention that one. \n\nLooking for an alternative to Apple Music as I am primarily interested in playing my ripped CDs from the past without being barraged with streaming options and other peoples’ ideas of great play lists, EverMusic seems like a solid choice. I urge the developers to take a good look At Apple’s UI design documentation in which intuitive and simple trumps complicated and opaque. Perhaps they all started out as Microsoft engineers. It *may* be that Apple has erected some roadblocks that stifle simplicity for potential rival programs, but the ideal would be for the user to be able to use Airdrop to transfer files directly to an iOS device and the device, seeing that that the files are music files, direct them to EverMusic’s files directory. As it is, they end up in Files, and that requires another confusing step to get them into EverMusic’s realm, Alternatively, if you want sync capabilities, you could have your EverMusic file folder on iCloud and attach to it with a clock the the EverMusic app. \n\nFor those who might want to use both Apple Music (which EverMusic still refers to as iTunes), you could potentially share the same folder. I don’t believe iCloud allows for differentiated sharing at the music folder or file level,  so one might have to settle for a the same files being present in both apps or  separate music libraries. In any event, I’m gradually working the best ways to simple manage my music for two different users with different musical tastes between on Mac with two user accounts and for iOS devices, but finding my own solutions befuddled by the too many options offered up by EverMusic. There should be one way, easy-peasy, Apple -friendly way to do this",
+    "date": "2026-11-24T18:10:57-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "us",
+    "id": "14816607225",
+    "author": "painting daily",
+    "rating": 1,
+    "title": "logged out of pro version - won’t log back in",
+    "content": "paid for trouble",
+    "date": "2026-11-21T05:55:36-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "us",
+    "id": "14734607430",
+    "author": "ilikeaudioandmusicstuff",
+    "rating": 4,
+    "title": "Good but needs work",
+    "content": "If you use this app across macOS and iOS, the way to do it is scan/build playlists/etc… on macOS, back up and restore to file, then AirDrop that backup file to populate the library on other devices. I really hope the developers see this review and add support for sync’ing across devices using iCloud Drive. It seems like many are asking for it.\n\nMy complaints are: The volume normalization isn’t usable because it boosts/cuts volume mid-song. They should adjust this to perform any boosts/cuts within the first few seconds of the song and leave it alone for the rest. It’s lame to have an audible volume dip when the chorus or a loud part kicks in!\n\nIt’s also annoying that file scan, metadata scan, and album artwork all seem to be separate scans. There should be 1 scan.\n\nThe app is solid otherwise. I plan to continue using the pro version for streaming my owned music library as it still seems like the best option.",
+    "date": "2026-10-31T10:45:34-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "mx",
+    "id": "14734391288",
+    "author": "Pasos dice",
+    "rating": 5,
+    "title": "Super aplicación de musica la recomiendo",
+    "content": "Super la recomiendo y eso que no es de paga ayuda muchísimo y tiene ecualizador gratis",
+    "date": "2026-10-31T09:40:42-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "fr",
+    "id": "14720521771",
+    "author": "Titeuf44",
+    "rating": 2,
+    "title": "Pas de passage de licence de l’iPhone vers MacBook",
+    "content": "Dommage que même avec le même compte iCloud, il est impossible de faire reconnaitre à l’application sur Mac l’achat pretium de mon iPhone",
+    "date": "2026-10-27T23:06:09-07:00",
+    "version": "9.0"
+  },
+  {
     "country": "ca",
     "id": "14601106324",
     "author": "A1iscoolguy",

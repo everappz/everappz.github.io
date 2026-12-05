@@ -328,5 +328,15 @@
     "content": "since last update it does not feel good. App becomes slow, skipping songs from cloud takes ages, before the last update no problems. Settings have been changed, app always starts now in library modus after closing :(",
     "date": "2026-10-02T23:22:58-07:00",
     "version": "7.7"
+  },
+  {
+    "country": "nl",
+    "id": "14844469625",
+    "author": "Tesj000000001",
+    "rating": 1,
+    "title": "Slow",
+    "content": "Loading from cloud takes forever",
+    "date": "2026-11-28T01:27:35-07:00",
+    "version": "7.8"
   }
 ]

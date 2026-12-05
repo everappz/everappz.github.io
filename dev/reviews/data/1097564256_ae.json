@@ -98,5 +98,15 @@
     "content": "This is very nice application for playing all type of audio formats. But there is a bug when connecting with bluetooth.\nScenario to produce bug.\n1-Play music and connect to bluetooth device\n2- Lock device while music is playing on bluetooth device.\n3- Observe when next song starts from the playlist its sound is not there in bluetooth dvice until you unlock device or change songs manually.\n\nKindly fix this issue i found this app after spending time to install and test applications for offline background music playing for my opus file extension.\n\nThanks",
     "date": "2019-09-15T02:16:48-07:00",
     "version": "2.5"
+  },
+  {
+    "country": "ae",
+    "id": "14863032604",
+    "author": "John Mtethods",
+    "rating": 5,
+    "title": "The best",
+    "content": "The best",
+    "date": "2026-12-02T09:58:56-07:00",
+    "version": "7.8"
   }
 ]

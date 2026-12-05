@@ -538,5 +538,15 @@
     "content": "Tiếc chưa có trên android. Mình hay nghe nhạc trên màn hình xe ô tô và máy tính bảng nhưng chưa có app để tải",
     "date": "2026-07-28T03:12:32-07:00",
     "version": "7.6"
+  },
+  {
+    "country": "vn",
+    "id": "14745778657",
+    "author": "chillwithtiger",
+    "rating": 5,
+    "title": "App ngon nhưng hơi mắc",
+    "content": "Chơi được nhạc lưu trên NAS qua share WebDAV, SMB và Google Drive. Giao diện trực quan, đẹp mắt. Nếu b nào nghe Audio Book + nghe nhạc nên mua Evermusic Pro rẻ hơn và có đánh dấu file đang nghe dở cũng do EVERAPPZ SL là nhà phát triển.",
+    "date": "2026-11-03T05:41:58-07:00",
+    "version": "7.8"
   }
 ]

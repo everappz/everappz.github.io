@@ -1,5 +1,505 @@
 [
   {
+    "country": "us",
+    "id": "14866978713",
+    "author": "Munvidi gabba",
+    "rating": 1,
+    "title": "Nice player, scummy ads",
+    "content": "The player is nice, but the dark patterns with their ads is gross. Close buttons that don’t close but open the link anyway. Random popups. Literally changed my review from 5 stars to 1. Also who wants to pay another subscription for an app?",
+    "date": "2026-12-03T08:02:18-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "ae",
+    "id": "14863032604",
+    "author": "John Mtethods",
+    "rating": 5,
+    "title": "The best",
+    "content": "The best",
+    "date": "2026-12-02T09:58:56-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "us",
+    "id": "14860095155",
+    "author": "bart jimpson",
+    "rating": 4,
+    "title": "fell off",
+    "content": "used to use this app whenever i would go offline but went to use it and now it stopped working (yes i have not updated my app for months) but i feel like a good app can run for ages before refusing to play music, good but im switching apps",
+    "date": "2026-12-01T16:59:00-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "us",
+    "id": "14855164359",
+    "author": "Serene Tami",
+    "rating": 2,
+    "title": "'Smoother playback' lol You broke it",
+    "content": "I loved —no, ADORED—this app, before someone decided to crush it into unusable pieces, and if I could I would corner those sadists and question them until they cried. I must admit that I don't care about a bunch of new bells and whistles brought in the last months of 2026, I just want my app—that I pay you for—to work. Every one of your clients will know exactly the frustration of a completely collapsed app that I am about to describe, where every single new audio file, like the teeny tiny little 3.2mb clip I just imported that finally drove me to come here to complain that you have absolutely BROKEN a great app, instead of just working, had to spin a little \"x\" in a circle for half an hour before *still not working*, and I know literally every customer you have knows exactly what I mean. I have fully given up on adding anything to my iPad Flacbox, because it will never work: never get beyond the spinning 'x'. I miss the app you were and hate the thought of trying to find another app to do what you did so well and so brilliantly. I will miss all my bookmarks on my audio files that have, or that, until you became a traitor to us and to yourself, marked my way into a podcast that will tell a fascinating story. I have no real words for the betrayal I feel about the fact that you, purposefully, broke the beautiful thing you had created. You are certainly not alone, but that doesn't soothe me. (I left one star to either move down before I leave, or hopefully —I never give up hope—to move back up to four or even five stars, if you can find a way to pull yourselves out of this death spiral.)",
+    "date": "2026-11-30T13:04:12-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "us",
+    "id": "14849338281",
+    "author": "GrEatMinUs",
+    "rating": 5,
+    "title": "Great app",
+    "content": "I’ve been using this app as my main music player. It’s a great free app and here I want to congrats to the support team that make app everyday better than before. Cheers 🥂",
+    "date": "2026-11-29T05:03:36-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "es",
+    "id": "14847231124",
+    "author": "gorguiano",
+    "rating": 5,
+    "title": "Reseña",
+    "content": "Es una aplicacion muy buena",
+    "date": "2026-11-28T15:55:06-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "nl",
+    "id": "14844469625",
+    "author": "Tesj000000001",
+    "rating": 1,
+    "title": "Slow",
+    "content": "Loading from cloud takes forever",
+    "date": "2026-11-28T01:27:35-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "it",
+    "id": "14832352085",
+    "author": "Lucas64@",
+    "rating": 5,
+    "title": "Aronne",
+    "content": "Di meglio non c’è la migliore in assoluto top!!!!",
+    "date": "2026-11-25T03:47:08-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "es",
+    "id": "14831161748",
+    "author": "MarAlicante7",
+    "rating": 1,
+    "title": "Genera pausa al abrir una canción desde archivos",
+    "content": "Cada vez que abro una canción nueva a los 2 segundos ocurre una pausa y pareciera que el archivo de audio se vuelve a abrir.",
+    "date": "2026-11-24T19:32:02-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "me",
+    "id": "14826619240",
+    "author": "Kostaornot",
+    "rating": 5,
+    "title": "My Review",
+    "content": "This app is so flexible, Parametric EQ, 10-Band EQ i made my Headphones sound the best they have ever sounded. The design of this app i think it could do better but it is clean it is definitely a their style. But please devs make a option where the artist names on albums is a header and the albums are sorted by the release date. So that they are easier to find. Other than that i have no complaints best app ever.",
+    "date": "2026-11-23T16:48:09-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "ru",
+    "id": "14804000555",
+    "author": "Tebxjwnofi",
+    "rating": 3,
+    "title": "CarPlay",
+    "content": "Не видит в  CarPlay после обновления",
+    "date": "2026-11-18T00:28:05-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "ru",
+    "id": "14799661464",
+    "author": "fryyuuy",
+    "rating": 5,
+    "title": "Fixed! Thx! (caching in the cloud audio player doesn't work)",
+    "content": "One wish after v.7.8:\nit would be nice to cache the song currently playing, and not only the next one in the list.\n\n1. Audio track caching in the audio player doesn't work when connecting to cloud storage via API (neither Google nor Yandex).\n(Upd for v.7.8: fixed, many Thx!)\n2. If the volume slider is removed in the audio player's personalization settings, the down arrow and comment button stop working. (Upd: fixed! Thx!)",
+    "date": "2026-11-16T16:56:19-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "il",
+    "id": "14796630504",
+    "author": "משהי פרץ",
+    "rating": 5,
+    "title": "מעולהה",
+    "content": "מדהים",
+    "date": "2026-11-15T22:57:21-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "my",
+    "id": "14792476865",
+    "author": "arrozz.writer",
+    "rating": 5,
+    "title": "TopPlayerYear2026",
+    "content": "This Is It. cant belive this kind of player are exist on iphone. Bravo.",
+    "date": "2026-11-14T22:23:59-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "ru",
+    "id": "14789934338",
+    "author": "Роман Краев",
+    "rating": 5,
+    "title": "Самое лучшее приложение для музыки офлайн",
+    "content": "Такое родное приложение уже. Год им пользуюсь, считаю что самый лучший плеер для айфона и всех устройств эппл. Ещё к тому же и файловый менеджер)",
+    "date": "2026-11-14T07:37:13-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "cn",
+    "id": "14788385223",
+    "author": "Null71Pika66",
+    "rating": 5,
+    "title": "锁屏歌词",
+    "content": "希望可以显示锁屏歌词",
+    "date": "2026-11-13T22:58:31-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "fr",
+    "id": "14780204461",
+    "author": "Gérald13300",
+    "rating": 1,
+    "title": "Mise à jour non fonctionnelle !!",
+    "content": "Avant la mise à jour, application tournait à merveille…\nAprès la dernière mise à jour, l’ouverture de certains morceaux fait carrément planter l’application qui se ferme soudainement. La mise en route de la lecture à partir de CarPlay, et aussi devenu un vrai calvaire.\nIl est urgent de corriger ces erreurs",
+    "date": "2026-11-11T21:21:44-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "us",
+    "id": "14769769316",
+    "author": "Loyalonly",
+    "rating": 5,
+    "title": "Fine",
+    "content": "I love itt",
+    "date": "2026-11-09T06:13:14-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "us",
+    "id": "14765638367",
+    "author": "mostmim",
+    "rating": 5,
+    "title": "Pro",
+    "content": "It’s really a useful player for serious music listeners. The key values are A LOT. From editing audio tags to every detail that can be customized in the app, all for free!!!\nThanks to the Flacbox team and btw I suggest that the player itself become more like Apple Music and the dark theme become darker with more contrast.\nThanks again, keep going!",
+    "date": "2026-11-08T05:16:42-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "cn",
+    "id": "14765382485",
+    "author": "東海哪吒",
+    "rating": 3,
+    "title": "最近更新",
+    "content": "越更新越难用，播放稍微大一点的文件还在WiFi播放卡出翔，开播放器即进入图书馆版面，没有固定其它项的设置入口，没用功能一大堆bug实在太多，真不如以前旧版简单好用！",
+    "date": "2026-11-08T03:53:55-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "jp",
+    "id": "14764269255",
+    "author": "鉢破れ",
+    "rating": 3,
+    "title": "満足してはいる",
+    "content": "でも、曲が2秒位早く終わるバグをなんとかして欲しい。",
+    "date": "2026-11-07T20:18:07-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "by",
+    "id": "14762211087",
+    "author": "OFFkuLer",
+    "rating": 4,
+    "title": "Не открывает ссылки. Визуализация. Блютуз",
+    "content": "1. Пока не работают многие ссылки на онлайн-радио.\n 2. Визуализация двигается с рывками. И хотелось бы, чтобы она работала фоном под основным экраном воспроизведения. \n3. Когда подключён к CarPlay, музыка воспроизводится автоматически, но если нажать на кнопку «Продолжить воспроизведение», то она возвращается на пару секунд назад и громкость резко увеличивается",
+    "date": "2026-11-07T08:21:11-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "mx",
+    "id": "14752295990",
+    "author": "Killjoy Mcr",
+    "rating": 1,
+    "title": "¿?",
+    "content": "No entiendo porque solo reproduce unas pocas canciones y no toda la biblioteca 😒 tengo más de 1,000 canciones y solo reproduce las mismas 10 en aleatorio!!!!",
+    "date": "2026-11-04T20:06:35-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "jp",
+    "id": "14750074949",
+    "author": "闇・ダーク",
+    "rating": 5,
+    "title": "新アプデで買い切りに踏み切った",
+    "content": "直近のアップデートにより、DSPが非常に充実しました。諸々追加して欲しい機能はまだまだありますが、使い心地の良さと多機能の両立はこのアプリならではだと感じ、買い切り版を購入することにしました。\nこれからも機能追加楽しみにしてます。\nそしてバグ修正もありがとうございました。",
+    "date": "2026-11-04T07:05:39-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "ca",
+    "id": "14749927577",
+    "author": "C.V7",
+    "rating": 1,
+    "title": "Offline playlists locked behind paywall",
+    "content": "Why is there a max playlist limit for OFFLINE uses? There's no server or hosting costs for it.\n\nPurely greedy choices",
+    "date": "2026-11-04T06:23:01-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "vn",
+    "id": "14745778657",
+    "author": "chillwithtiger",
+    "rating": 5,
+    "title": "App ngon nhưng hơi mắc",
+    "content": "Chơi được nhạc lưu trên NAS qua share WebDAV, SMB và Google Drive. Giao diện trực quan, đẹp mắt. Nếu b nào nghe Audio Book + nghe nhạc nên mua Evermusic Pro rẻ hơn và có đánh dấu file đang nghe dở cũng do EVERAPPZ SL là nhà phát triển.",
+    "date": "2026-11-03T05:41:58-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "jp",
+    "id": "14740507297",
+    "author": "深海ターコイズ",
+    "rating": 3,
+    "title": "満足していたが",
+    "content": "いいところはハイレゾ可能と音楽再生画面の魔改造が自由なところ。\nただmacとスマホで使っているが最近再生が勝手に止まってしまうようになったので直してほしい。\nスマホはウィジェットから再生しなければ変にならないけど、macの不具合の原因は分からない。\nあとは秒スキップ時にラグが少しあるのが気になるかな。",
+    "date": "2026-11-01T21:15:29-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "de",
+    "id": "14737038619",
+    "author": "Quantum69",
+    "rating": 1,
+    "title": "Offline Download not possible",
+    "content": "I bought this app for the offline download feature from my NAS, but it doesn't work. The app crashes after 5 seconds.",
+    "date": "2026-11-01T01:43:32-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "ca",
+    "id": "14736050838",
+    "author": "Turanista",
+    "rating": 4,
+    "title": "Was amazing until IOS 27.2 update",
+    "content": "I absolutely happy with the sound quality of the Flacbox. I have a wide collection of hires music in wv, dsf and flac format. Sound FX was an absolute banger but the IOS 27.2 update crashed the app by disabling the Sound FX playback engine. Please release the bug fix as soon as possible, I’m a paid subscriber and want to keep using this player.",
+    "date": "2026-10-31T19:49:51-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "pl",
+    "id": "14733634177",
+    "author": "Mka331",
+    "rating": 4,
+    "title": "One thing missing",
+    "content": "The only thing I miss from my previous offline player is that the effects stays for one song only. If it will change I'll give 5 stars",
+    "date": "2026-10-31T06:13:28-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "by",
+    "id": "14731438738",
+    "author": "Какой-то человек из игры",
+    "rating": 5,
+    "title": "I like it",
+    "content": "Using it every day, and cool app for night listening auto off and etc",
+    "date": "2026-10-30T16:08:03-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "us",
+    "id": "14731399371",
+    "author": "G-2110",
+    "rating": 4,
+    "title": "Buena Pero…. Anuncios",
+    "content": "La app es muy buena y el Equalizador da bastante potencia a los bajos y claridad a agudos pero siento que la publicidad es invasiva a la hora de querer reproducir música",
+    "date": "2026-10-30T15:52:57-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "de",
+    "id": "14727213994",
+    "author": "Maxe704",
+    "rating": 5,
+    "title": "Top Player",
+    "content": "Ich habe meine gesamte Sammlung an Musik in meinen Dateien und verwende nur noch diesen Player. Equalizer ist auch vorhanden sodass ich den Sound noch besser für meine Kopfhörer tunen kann. Kann ich wärmstens empfehlen!",
+    "date": "2026-10-29T14:35:13-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "es",
+    "id": "14726809423",
+    "author": "Simaneitor",
+    "rating": 1,
+    "title": "Dejo de funcionar",
+    "content": "Actualicé y aún así siguió sin funcionar, una pena por que para mí era indispensable",
+    "date": "2026-10-29T12:10:36-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "ge",
+    "id": "14724420881",
+    "author": "DonDavido21",
+    "rating": 5,
+    "title": "Best of the Best",
+    "content": "Magnificent",
+    "date": "2026-10-28T22:28:15-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "es",
+    "id": "14723717499",
+    "author": "BADZBASS23",
+    "rating": 5,
+    "title": "Funciona de lujo",
+    "content": "Es muy útil y te permite hacer mogollón de cosas.",
+    "date": "2026-10-28T17:26:42-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "ua",
+    "id": "14723005076",
+    "author": "shaa1887",
+    "rating": 5,
+    "title": "best for music",
+    "content": "In my opinion, this is the best update we’ve had in a while! There were some bugs, but they’ve been fixed! It’s great to see that they listen to their users 😁",
+    "date": "2026-10-28T13:02:45-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "us",
+    "id": "14722593671",
+    "author": "cowbowfromhell",
+    "rating": 2,
+    "title": "Not recommended",
+    "content": "I don’t recommend this app for a few reasons:\n1. Privacy policy isn’t transparent on whether user music and playlist data is collected or not.\n2. Convoluted and nested “files” and “connect” tabs just introduce more unnecessary difficulty for a music app.\n3. Not as polished and bug-free as I expected, considering the app is ad-supported. There are free alternatives which work well without ads and issues.\n\nHaving said that, I appreciate the EQ system in this app. However, that’s the only plus I can recall.",
+    "date": "2026-10-28T10:47:11-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "jp",
+    "id": "14720875729",
+    "author": "パクたん",
+    "rating": 4,
+    "title": "リプレイゲイン",
+    "content": "音量の正規化を使うと音が不自然になってしまいます。\nリプレイゲインタグを参照するようにしてください。\nこれ以外は本当に素晴らしいので、ぜひお願いします。",
+    "date": "2026-10-28T01:46:44-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "us",
+    "id": "14720497296",
+    "author": "Un111KnoWn",
+    "rating": 1,
+    "title": "no more watch ad for premium",
+    "content": "can no longer watch an ad to unlock premium",
+    "date": "2026-10-27T22:54:10-07:00",
+    "version": "7.8"
+  },
+  {
+    "country": "at",
+    "id": "14715812562",
+    "author": "Kodijack2004",
+    "rating": 5,
+    "title": "Excellent",
+    "content": "A superb app that flawlessly plays a wide range of audio formats (including .ape) - Highly recommended !",
+    "date": "2026-10-26T18:04:34-07:00",
+    "version": "7.7"
+  },
+  {
+    "country": "in",
+    "id": "14713878620",
+    "author": "RazzSekhar",
+    "rating": 5,
+    "title": "This music player is out of the box!",
+    "content": "Amazingly surprised with the quality of this masterpiece 🙏",
+    "date": "2026-10-26T07:33:56-07:00",
+    "version": "7.7"
+  },
+  {
+    "country": "au",
+    "id": "14712557717",
+    "author": "Code2Australia",
+    "rating": 5,
+    "title": "Once you get to know it, it is GOOD",
+    "content": "Once you get to know it. Still don’t know all the in’s and out’s for certain settings, but it plays well and is stable. Will also try the Android version soon.",
+    "date": "2026-10-25T23:43:14-07:00",
+    "version": "7.7"
+  },
+  {
+    "country": "pe",
+    "id": "14712426401",
+    "author": "BudaPez93",
+    "rating": 5,
+    "title": "Genial",
+    "content": "Muy buena aplicación fácil y sencillo para reproducir archivos FLAC",
+    "date": "2026-10-25T22:38:28-07:00",
+    "version": "7.7"
+  },
+  {
+    "country": "es",
+    "id": "14704800476",
+    "author": "SAW2509",
+    "rating": 4,
+    "title": "Best player out there except for one thing",
+    "content": "It used to be perfect, good ui and ux, snappy and ad free, but they added a lot of ads although they’re limited to inapp banners and popups, no ads disturbing your music play, although you can find a free workaround for this (not just turning off your wifi). You can buy a lifetime product which is rare these days, so no need to pay for a subscription. Another bad thing is it’s IOS only, so if you buy it kinda locks you into apple ecosystem further, I mean, it’s hard for me to get used to other players with how good this one feels and looks. It also has native support for Last.fm if you like to track your listening, aswell as a vast library of other techy and nerdy features that I don’t use.",
+    "date": "2026-10-24T03:09:04-07:00",
+    "version": "7.7"
+  },
+  {
+    "country": "in",
+    "id": "14704670991",
+    "author": "AmithApk",
+    "rating": 4,
+    "title": "Shuffle issue",
+    "content": "The only issue is when u shuffle all songs it shuffles songs with only few alphabets.",
+    "date": "2026-10-24T02:20:11-07:00",
+    "version": "7.7"
+  },
+  {
+    "country": "de",
+    "id": "14701099373",
+    "author": "Celal_kcc",
+    "rating": 2,
+    "title": "Mixed feelings",
+    "content": "I am using my NAS to stream music. Tried SMB, jellyfin and navidrome. The indexing is so slow, I could download the files instead of streaming. I got the premium App not knowing that a rescan of the library opens every file again, instead of incremental scanning. Even with Navidrome, which preindexes the music for clients like flacbox if I am not mistaken. I don‘t know what the „Background scanning“ is supposed to mean, because either it does not scan and read metadata when I switch to another app, or it‘s so slow that the difference is not noticeable. This was not worth 70€ (for me at least) It‘s a shame, because the player itself, looks and feel etc. are the best I could find. I tried a lot and this app is just the best. Two things that would make me very happy with this purchase: incremental syncing, major flaw imo and the ability to resize playlist images :)",
+    "date": "2026-10-23T05:49:27-07:00",
+    "version": "7.7"
+  },
+  {
+    "country": "jp",
+    "id": "14691267618",
+    "author": "L3891",
+    "rating": 5,
+    "title": "とても良いのだが",
+    "content": "プレイリストの同期が、バックアップ→ファイル保存→ファイルから探して復元→再起動という手間がかかるので、これだけどうにかして自動同期とか、ワンタップで同期にならないかなぁ…\nMac版アプリでプレイリストいじったときにバックアップと復元するのちょっと手間です。\nそこだけ。そこだけ気になる。",
+    "date": "2026-10-20T17:11:48-07:00",
+    "version": "7.7"
+  },
+  {
+    "country": "ch",
+    "id": "14688536531",
+    "author": "Von Parking",
+    "rating": 2,
+    "title": "Sloppy playback with SMB",
+    "content": "I downloaded this app to stream my CD rips from my computer to my ipad, sadly the app tells you directly that the audio is played at 880kbps, which is lossy if i wanted lossy audio i could just listen to spotify, but most importantly the last two seconds of every track is being cut and muted making album playback a pain, the transitions between tracks are simply ruined",
+    "date": "2026-10-20T01:44:09-07:00",
+    "version": "7.7"
+  },
+  {
+    "country": "pk",
+    "id": "14687313182",
+    "author": "Unknownscat",
+    "rating": 2,
+    "title": "Broken search feature",
+    "content": "Plz fix the broken search  feature you can’t leave the search in the folder icon and can’t go back to the folders it self the search works fine but once you open it you’ll have to restart to move to the folder again",
+    "date": "2026-10-19T16:47:26-07:00",
+    "version": "7.7"
+  },
+  {
     "country": "ma",
     "id": "14683262156",
     "author": "mouadbouazza",

@@ -238,5 +238,15 @@
     "content": "Genial funciona perfectamente gracias sigan mejorando",
     "date": "2026-09-28T22:26:45-07:00",
     "version": "8.9"
+  },
+  {
+    "country": "es",
+    "id": "14720700844",
+    "author": "GaizkaDC",
+    "rating": 1,
+    "title": "no funciona con librerías grandes",
+    "content": "Rendimiento deficiente e inestable: Los tiempos de carga son excesivamente lentos y la gestión de la biblioteca musical resulta disfuncional en el uso diario.\nFallo en funciones automáticas: La descarga automática de carátulas y metadatos de artistas no funciona de manera autónoma, exigiendo intervención manual continua para que la biblioteca sea navegable, lo cual no se corresponde con lo publicitado para una versión de pago.\nInutilizable en el coche (CarPlay): La lentitud de sincronización y carga hace que sea imposible acceder a los artistas y álbumes mientras conduzco. Si la librería tiene, digamos, 100 artistas, llegar a la \"D\" es tarea imposible porque no llega a cargar.",
+    "date": "2026-10-28T00:30:04-07:00",
+    "version": "9.0"
   }
 ]
