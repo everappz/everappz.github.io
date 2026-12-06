@@ -210,7 +210,10 @@ The `<strong>`, `&nbsp;`, `<br class="...">` tags stay exactly in place.
 
 ## Validation After Translation
 
-1. Check YAML validity: `ruby -ryaml -e 'YAML.load_file("i18n/XX.yaml")'`
+1. Check YAML validity:
+   - i18n files: `ruby -ryaml -e 'YAML.load_file("i18n/XX.yaml")'`
+   - Content frontmatter (Ruby 3.1+ rejects an unquoted `date:` unless `Date` is permitted):
+     `ruby -rdate -ryaml -e 'YAML.load(File.read(ARGV[0]).split(/^---$/)[1], permitted_classes: [Date])' content/path/_index.XX.md`
 2. Build site: `hugo --quiet`
 3. Check for HTML entities: `grep -oh '&[a-z]\{2,\};' content/_index.XX.md | grep -v 'nbsp\|amp'`
 4. Check for broken shortcodes: `grep -rl 'HAHAHUGOSHORTCODE' public/`
