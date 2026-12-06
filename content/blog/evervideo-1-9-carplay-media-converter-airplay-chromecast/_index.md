@@ -20,24 +20,20 @@ authors:
 
 - **Apple CarPlay** - browse your library, files, and cloud storage on the car screen.
 - **CarPlay video** - in cars that support AirPlay video, watch videos on the car screen while parked. MKV, WebM, AVI, and other formats are converted on the fly, so every video on your iPhone can play there.
-- **AirPlay and Chromecast for almost any video** - MKV, AVI, WebM, HEVC, AV1, Dolby Vision, DTS, and other formats are converted on the fly while you watch.
+- **AirPlay and Chromecast for almost any video** - MKV, AVI, WebM, HEVC, AV1, DTS, and other formats are converted on the fly while you watch.
 - **Track selection and equalizer while casting** - pick the audio and video track and use the equalizer on AirPlay and Chromecast.
 - **Media Converter** - convert videos, extract audio, make GIFs, and export videos from Photos and iTunes.
 - **Wi-Fi Drive** - video and music players right in your computer's browser, plus a photo gallery, grid view, and sorting.
 - **Thumbnail previews** - see the frame while you scrub through a video.
 - **Resume when a device connects** - playback continues when CarPlay or headphones reconnect.
 - **Customizable tab bar and sidebar** - choose the items and their order on iPhone, iPad, and Mac.
-- **New settings design** - clearer sections and a new intro.
 - **No ads, no trackers** - no more ads and no analytics trackers.
-- **Higher free limits** - more playlists, cloud accounts, favorites, and queue items in the free version.
 
 ---
 
 ## Hello everyone!
 
 This is one of our biggest updates. Evervideo now works with **CarPlay**, can **convert videos**, and **streams almost any video to your TV**. On top of that, we removed every ad and every analytics tracker from the app, and the free version is now much more generous.
-
-{{< ls-app-store-badges products="evervideo:ios, evervideo:macos" >}}
 
 ## Apple CarPlay
 
@@ -46,16 +42,16 @@ Evervideo 1.9 brings your video and audio collection to the car. Connect your iP
 - **Media library** with your videos, albums, playlists, recently played, and favorites.
 - **Files** on your iPhone, with thumbnails that appear as soon as they are generated, and the same tinted file icons you know from the app.
 - **Connections**: browse your cloud storage, NAS, and media servers (Dropbox, Google Drive, OneDrive, iCloud Drive, Plex, Jellyfin, SMB, WebDAV, and more) right from the car.
-- **Photos and iTunes library**: play videos and music from your Photos library and your Apple Music/iTunes library.
+- **Photos and iTunes library**: play videos and music from your Photos library and your iTunes library.
 - **Settings** in a clear two-column tile layout, so you can change playback options safely from the car display.
 
 Audio from any video plays through your car speakers, which is perfect for concert recordings, lectures, podcasts in video form, and long audiobook-style videos.
 
 ### Watch Videos on the Car Screen
 
-**In cars that support AirPlay video, you can also watch videos on the car screen** while parked, and Evervideo converts videos on the fly so they can play there.
+In cars that support **AirPlay video**, you can also watch videos on the car screen while parked, and Evervideo converts videos on the fly so they can play there.
 
-Here is how it works. Video in CarPlay is delivered to the car's display through AirPlay, so when your iPhone connects to CarPlay, Evervideo switches playback to its AirPlay engine. Videos the car can show directly (MP4, MOV, and M4V with H.264 or HEVC) open in video mode right away. Other videos stored on your iPhone, such as MKV, WebM, or AVI files, are converted on the fly by the same engine that powers AirPlay transcoding (see [how it works inside](#how-it-works-inside) below). Videos that can't be shown on the car screen keep playing as audio. When CarPlay disconnects, Evervideo returns to the playback engine you chose in the settings.
+Here is how it works. Video in CarPlay is delivered to the car's display through AirPlay, so when your iPhone connects to CarPlay, Evervideo switches playback to its AirPlay engine. Videos the car can show directly (MP4, MOV, and M4V with H.264 or HEVC) open in video mode right away. Other videos stored on your iPhone, such as MKV, WebM, or AVI files, are converted on the fly by the same engine that powers AirPlay transcoding. Videos that can't be shown on the car screen keep playing as audio. When CarPlay disconnects, Evervideo returns to the playback engine you chose in the settings.
 
 Video on the car screen needs a car that supports AirPlay video in CarPlay, and iOS 26.4 or later.
 
@@ -72,23 +68,23 @@ CarPlay video uses the **AirPlay transcoding settings**, so one place controls b
 
 ### Resume When a Device Connects
 
-Ever got into the car, connected CarPlay, and heard nothing until you pressed Play? The new **Resume when a device connects** option fixes that. When it is on, playback continues automatically when **CarPlay, headphones, or another audio device reconnects** after a disconnect. Turn it on in the player settings.
+Ever got into the car, connected CarPlay, and heard nothing until you pressed Play? The new **Resume when a device connects** option fixes that. When it is on, playback continues automatically when CarPlay, headphones, or another audio device reconnects after a disconnect. Turn it on in the player settings.
 
 ## AirPlay and Chromecast Now Play Almost Any Video
 
-Apple TV and Chromecast are great, but they only understand a short list of formats. Send them an MKV file, an HEVC video, or a movie with DTS audio, and you often get an error, a black screen, or only the sound. **Evervideo 1.9 fixes this with on-the-fly transcoding.** When a video uses a format the TV can't play, Evervideo converts it on your iPhone, iPad, or Mac while you watch, and streams the result over your local network. Files the device already supports are sent as they are, with no quality loss.
+Apple TV and Chromecast are great, but they only understand a short list of formats. Send them an MKV file, an HEVC video, or a movie with DTS audio, and you often get an error, a black screen, or only the sound. Evervideo 1.9 fixes this with **on-the-fly transcoding**. When a video uses a format the TV can't play, Evervideo converts it on your iPhone, iPad, or Mac while you watch, and streams the result over your local network. Files the device already supports are sent as they are, with no quality loss.
 
-### <a id="how-it-works-inside"></a>How It Works Inside
+### How It Works Inside
 
 Evervideo has a built-in transcoding engine based on **FFmpeg**, the open-source media toolkit used by most video software. It works in five steps:
 
 1. **Probe.** When you start casting, Evervideo reads the file's streams (container, video codec, audio codec, resolution, HDR, and duration) and checks them against what the receiver can decode. If the AirPlay device or Chromecast can play the file as it is, the original file is streamed directly and nothing is converted.
-2. **Convert only what is needed.** If only part of the file is a problem, only that part is converted. An MKV with H.264 video and DTS audio keeps its video stream untouched (just repackaged), and only the audio is converted to AAC. Video that needs work, such as HEVC, VP9, AV1, or Dolby Vision, is encoded to **H.264 using the Apple video encoder in your device's chip (VideoToolbox)**, which is fast and power-efficient. Heavy sources like 10-bit HEVC are also **decoded in hardware**.
-3. **Stream as HLS.** The result is written as an **HLS stream** (HTTP Live Streaming, the same format Apple TV and streaming services use): a playlist plus short 6-second segments. Playback starts as soon as the first couple of segments are ready, usually within a few seconds, while conversion keeps running ahead of you in the background.
+2. **Convert only what is needed.** If only part of the file is a problem, only that part is converted. An MKV with H.264 video and DTS audio keeps its video stream untouched (just repackaged), and only the audio is converted to AAC. Video that needs work, such as HEVC, VP9, AV1, or Dolby Vision, is encoded to H.264 using the Apple video encoder in your device's chip (VideoToolbox), which is fast and power-efficient. Heavy sources like 10-bit HEVC are also decoded in hardware.
+3. **Stream as HLS.** The result is written as an HLS stream (HTTP Live Streaming, the same format Apple TV and streaming services use): a playlist plus short 6-second segments. Playback starts as soon as the first couple of segments are ready, usually within a few seconds, while conversion keeps running ahead of you in the background.
 4. **Serve it on your network.** Evervideo runs a small media server inside the app. The Apple TV, Chromecast, or car loads the stream directly from your iPhone, iPad, or Mac over your local network, so nothing is uploaded to the internet and no cloud service is involved. This is also why both devices must be able to reach each other: if the AirPlay device never connects to the stream, Evervideo warns you and explains how to fix the network.
-5. **Seek anywhere.** If you jump ahead past the part converted so far, Evervideo starts a new pass from that point instead of making you wait, and keeps the scrubber showing the full length of the movie. Parts already converted are kept in the **transcoding cache**, so replays and repeats start instantly.
+5. **Seek anywhere.** If you jump ahead past the part converted so far, Evervideo starts a new pass from that point instead of making you wait, and keeps the scrubber showing the full length of the movie. Parts already converted are kept in the transcoding cache, so replays and repeats start instantly.
 
-A few more details:
+### A Few More Details
 
 - **HDR to SDR.** With *Convert HDR to SDR* on, HDR10 and HLG colors are tone-mapped to standard BT.709 colors, so HDR videos look right on TVs without HDR.
 - **Equalizer baked in.** An Apple TV or Chromecast decodes the stream itself, so effects running on your phone would never reach it. While the audio or video equalizer is on, Evervideo adds your equalizer settings into the converted stream. When you move a slider, the stream restarts from the current position with the new settings.
@@ -98,13 +94,13 @@ A few more details:
 
 ### AirPlay (Apple TV and AirPlay 2 TVs)
 
-- **MP4, MOV, and M4V** files with **H.264 or HEVC** video play directly, without transcoding.
-- **MKV, WebM, AVI** and other containers AirPlay can't stream are converted on the fly. H.264 video is kept as it is; other video such as **HEVC, VP9, or AV1** is converted to H.264.
-- Audio AirPlay supports (**AAC, MP3, ALAC, FLAC, WAV**) plays directly. Other audio such as **DTS, Opus, Vorbis, APE, or DSD** is converted to AAC.
+- **MP4, MOV, and M4V** files with H.264 or HEVC video play directly, without transcoding.
+- **MKV, WebM, AVI** and other containers AirPlay can't stream are converted on the fly. H.264 video is kept as it is; other video such as HEVC, VP9, or AV1 is converted to H.264.
+- **AAC, MP3, ALAC, FLAC, WAV** (Audio AirPlay supports) plays directly. Other audio such as DTS, Opus, Vorbis, APE, or DSD is converted to AAC.
 
 ### Google Chromecast, Google TV, and Android TV
 
-- Video in **H.264 or VP8** plays directly. **HEVC (H.265), Dolby Vision, VP9, and AV1** are converted to H.264, so you get picture and sound instead of sound only.
+- Video in **H.264 or VP8** plays directly. **HEVC (H.265), VP9, and AV1** are converted to H.264, so you get picture and sound instead of sound only.
 - Audio in **AAC, MP3, FLAC, Opus, Vorbis, and WAV** plays directly. **AC-3, E-AC-3, DTS, and ALAC** are converted to AAC.
 - **Chromecast now works in the Mac app too**, so you can cast from your Mac to any Chromecast or TV with Chromecast built-in.
 
@@ -124,9 +120,9 @@ Each casting type has its own transcoding settings, so you can tune them to your
 
 ### Track Selection and Equalizer While Casting
 
-Movies with several audio tracks (for example, original language plus a dub, or a director's commentary) are common in MKV files. In Evervideo 1.9 you can **choose the audio track and the video track while streaming to AirPlay or Chromecast**, and the **audio and video equalizer keep working** too. Boost dialogue, adjust brightness and contrast for a dark room, or pick your language, all while the video plays on the big screen.
+Movies with several audio tracks (for example, original language plus a dub, or a director's commentary) are common in MKV files. In Evervideo 1.9 you can choose the audio track and the video track while streaming to AirPlay or Chromecast, and the audio and video equalizer keep working too. Boost dialogue, adjust brightness and contrast for a dark room, or pick your language, all while the video plays on the big screen.
 
-We also redesigned the **AirPlay and Chromecast device screens**, and added clearer messages: the player now shows which device a video is playing on, and if an AirPlay device can't reach the stream (for example, when the Apple TV is on a cable and the iPhone is on a guest Wi-Fi network), Evervideo tells you what went wrong and how to fix it.
+We also redesigned the AirPlay and Chromecast device screens, and added clearer messages: the player now shows which device a video is playing on, and if an AirPlay device can't reach the stream (for example, when the Apple TV is on a cable and the iPhone is on a guest Wi-Fi network), Evervideo tells you what went wrong and how to fix it.
 
 ## New Media Converter
 
@@ -134,7 +130,7 @@ Evervideo 1.9 adds a full **Media Converter** built right into the app. Until no
 
 Open the context menu of any video or audio file and choose **Convert video**, **Convert audio**, or **Extract audio**. Pick a ready-made configuration or set every option yourself, choose the audio track when a file has more than one, and tap **Convert**. Conversions run in the background as tasks: you can keep watching, browsing, or using other apps while they work, follow the progress in the conversion task list, and find the results in the new **Converted files** folder. From there you can play them, move them to a folder, upload them to a cloud, or share them with any app.
 
-The converter is built on **FFmpeg**, so it reads practically every format Evervideo can play: MKV, AVI, WMV, FLV, WebM, MOV, MP4, TS, and many more. For MP4 and MOV output it uses the **Apple video encoder in your device's chip**, which makes conversion many times faster than software encoding and easier on the battery.
+The converter is built on **FFmpeg**, so it reads practically every format Evervideo can play: MKV, AVI, WMV, FLV, WebM, MOV, MP4, TS, and many more. For MP4 and MOV output it uses the Apple video encoder in your device's chip, which makes conversion many times faster than software encoding and easier on the battery.
 
 ### Video Conversion Presets
 
@@ -202,10 +198,6 @@ The same audio presets work for your music and audio files. Convert FLAC to MP3 
 
 Videos in your **Photos library** and your **iTunes / Apple Music library** can now be converted and exported into your Evervideo files. Save a video from Photos as a smaller MP4 to send it, turn a slow-motion or HDR clip into a version that plays everywhere, or keep a copy of a music video as a regular file that you can upload to a cloud or move to your computer.
 
-### Free and Premium
-
-The free version can convert up to 50 files per day. Premium removes the limit and gives you unlimited media conversion.
-
 ## Wi-Fi Drive: Watch and Listen in Your Computer's Browser
 
 [**Wi-Fi Drive**](/docs/howto/how-to-transfer-files-wirelessly-from-a-computer-to-an-iphone-using-wifi-drive/) turns your iPhone or iPad into a wireless drive for any computer on the same network. In 1.9 it becomes a full media center in the browser:
@@ -221,18 +213,18 @@ The free version can convert up to 50 files per day. Premium removes the limit a
 
 ## Thumbnail Previews While Scrubbing
 
-When you drag the progress bar, Evervideo now shows a **thumbnail preview** of the frame at that position. Finding a scene in a long movie, a moment in a lecture, or the start of a song in a concert video now takes seconds instead of guesswork.
+When you drag the progress bar, Evervideo now shows a thumbnail preview of the frame at that position. Finding a scene in a long movie, a moment in a lecture, or the start of a song in a concert video now takes seconds instead of guesswork.
 
 ## Customize the Tab Bar and the Sidebar
 
 Make Evervideo yours:
 
-- **iPhone tab bar**: choose which items appear and their order. You can also turn on **Minimize tab bar on scroll**, so the tab bar and the mini player collapse while you scroll down and come back when you scroll up.
+- **iPhone tab bar**: choose which items appear and their order. You can also turn on Minimize tab bar on scroll, so the tab bar and the mini player collapse while you scroll down and come back when you scroll up.
 - **iPad and Mac sidebar**: choose which sections appear and their order, and pick exactly which connections, folders, external folders, and playlists show in the sidebar.
 
 ## No Ads, No Analytics Trackers
 
-Evervideo 1.9 has **no ads** and **no analytics trackers**. We removed the advertising and analytics SDKs from the app completely. Your viewing habits stay on your device, and nothing interrupts your movie.
+Evervideo 1.9 has no ads and no analytics trackers. We removed the advertising and analytics SDKs from the app completely. Your viewing habits stay on your device, and nothing interrupts your movie.
 
 ## Higher Limits in the Free Version
 
@@ -257,20 +249,20 @@ Videos recorded on iPhone in portrait or upside down now play in the correct ori
 
 ### Picture in Picture and Video View Fixes
 
-We fixed cases where **Picture in Picture** didn't return to the player correctly and where the **video view sometimes disappeared**. Playback is steadier when the app window loses focus, too.
+We fixed cases where Picture in Picture didn't return to the player correctly and where the video view sometimes disappeared. Playback is steadier when the app window loses focus, too.
 
-### New Settings Design and a New Intro
+### New Settings Design
 
-Settings are reorganized into clear sections that you can **collapse and expand**, with simpler screens for playback, media library, file manager, user interface, and CarPlay. New users get a **new intro** that shows the main features in a few steps.
+Settings are reorganized into clear sections that you can collapse and expand, with simpler screens for playback, media library, file manager, user interface, and CarPlay.
 
 ### Choose Whether Your Files Are in iPhone Backups
 
-Large video files can fill your iCloud backup fast. In the backup settings you can now **exclude local files and album covers from iTunes and iCloud device backups**. The files stay on your device, they are just not copied into the backup.
+Large video files can fill your iCloud backup fast. In the backup settings you can now exclude local files and album covers from iTunes and iCloud device backups. The files stay on your device, they are just not copied into the backup.
 
 ### Mac Improvements
 
-- **Chromecast** casting is now available in the Mac app.
-- The **window resizes to fit the video** when you open it.
+- Chromecast casting is now available in the Mac app.
+- The window resizes to fit the video when you open it.
 - Closing the player window now behaves like a Mac app should.
 
 ### Stability and Translations
