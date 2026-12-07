@@ -93,7 +93,7 @@ Un cop obriu la pantalla de Comentaris, podeu canviar entre tres modes lliscant 
 Aquesta configuració assegura que pugueu veure fàcilment comentaris, lletres i fitxers LRC per a les vostres pistes d'àudio.
 
 ## Conclusió
-L'addició de comentaris a les pistes d'àudio a Evermusic i Flacbox marca un salt significatiu en la interacció de l'usuari i la personalització. Tant si sou aficionats a la música com estudiants d'idiomes, aquesta funció us permet interactuar amb les vostres pistes d'una manera completament nova. Endinseu-vos en el món dels comentaris d'àudio personalitzats i redescobriu la vostra biblioteca musical amb Evermusic i Flacbox. Milloreu la vostra experiència musical, un comentari a la vegada.
+L'addició de comentaris a les pistes d'àudio a Evermusic i Flacbox marca un salt significatiu en la interacció de l'usuari i la personalització. Tant si sou aficionat a la música com estudiant d'idiomes, aquesta funció us permet interactuar amb les vostres pistes d'una manera completament nova. Endinseu-vos en el món dels comentaris d'àudio personalitzats i redescobriu la vostra biblioteca musical amb Evermusic i Flacbox. Milloreu la vostra experiència musical, un comentari a la vegada.
 
 ## PMF
 

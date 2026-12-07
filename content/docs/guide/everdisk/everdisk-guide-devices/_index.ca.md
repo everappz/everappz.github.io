@@ -45,7 +45,7 @@ Els usuaris gratuïts poden desar fins a **10** connexions. Premium elimina el l
 
 ## Explorar, reproduir i descarregar
 
-Un cop connectats, premeu el servidor per obrir-lo:
+Un cop connectat, premeu el servidor per obrir-lo:
 
 - **Explora** les carpetes en llista o quadrícula, ordeneu-les i mireu-ne les miniatures. Els servidors DLNA també mostren els detalls i les caràtules de la música.
 - **Reprodueix** àudio i vídeo. L'àudio va a la cua del minireproductor; el vídeo es reprodueix a pantalla completa. La cerca funciona mentre un arxiu es reprodueix en temps real.

@@ -266,7 +266,7 @@ La secció Accés ràpid es troba a la part superior de la pantalla. Us dona acc
 
 ## Altres Serveis
 
-Aquesta secció mostra funcions extra que milloren la vostra experiència. Actualment, l'app admet el scrobbling de **Last.fm** — quan está connectat, les vostres estadístiques de reproducció s'envien automàticament al vostre compte de Last.fm. Després podeu visitar el vostre perfil de Last.fm per veure anàlisi d'escolta i obtenir recomanacions de música personalitzades. Hi ha instruccions de configuració detallades disponibles [aquí](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm).
+Aquesta secció mostra funcions extra que milloren la vostra experiència. Actualment, l'app admet el scrobbling de **Last.fm** — quan està connectat, les vostres estadístiques de reproducció s'envien automàticament al vostre compte de Last.fm. Després podeu visitar el vostre perfil de Last.fm per veure anàlisi d'escolta i obtenir recomanacions de música personalitzades. Hi ha instruccions de configuració detallades disponibles [aquí](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm).
 
 {{< cards cols="1">}}
   {{< ls-card title="" subtitle="Connexió a Last.fm a Flacbox" image="/docs/guide/flacbox/img/last-fm-connect.webp" >}}

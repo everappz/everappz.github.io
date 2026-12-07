@@ -189,7 +189,7 @@ Per a cada fitxer o carpeta a l'app, hi ha diverses accions disponibles, accessi
   {{< ls-card title="" subtitle="Menú de més accions de la carpeta sense connexió" image="/docs/guide/evermusic/evermusic-guide-local-files/img/local-files-offline-folders.webp" >}}
 {{< /cards >}}
 
-El mode sense connexió és una funció pràctica que us permet accedir a la vostra música favorita fins i tot quan no esteu connectats a Internet. Quan activeu el mode sense connexió per a qualsevol àlbum, artista, llista de reproducció, gènere o carpeta remota, tots els fitxers dins d'aquella col·lecció es descarregaran automàticament al vostre dispositiu per a reproducció sense connexió. Podeu accedir còmodament a aquests fitxers a la secció "Carpetes sense connexió" de l'app.
+El mode sense connexió és una funció pràctica que us permet accedir a la vostra música favorita fins i tot quan no esteu connectat a Internet. Quan activeu el mode sense connexió per a qualsevol àlbum, artista, llista de reproducció, gènere o carpeta remota, tots els fitxers dins d'aquella col·lecció es descarregaran automàticament al vostre dispositiu per a reproducció sense connexió. Podeu accedir còmodament a aquests fitxers a la secció "Carpetes sense connexió" de l'app.
 
 El que és encara més convenient és que quan afegiu nous fitxers al servidor remot a la carpeta que heu marcat per a ús sense connexió, aquestes noves incorporacions també es descarregaran automàticament al vostre dispositiu. Així us assegureu que teniu la música més recent llesta per gaudir sense connexió.
 
@@ -213,7 +213,7 @@ La pantalla exposa cada opció agrupada en seccions clarament etiquetades:
 
 Trieu com es permet que les descàrregues i pujades usin la xarxa:
 
-- **Wi-Fi:** Les transferències només s'executen quan esteu connectats a una xarxa Wi-Fi. Useu aquesta opció si teniu un pla de dades mòbils limitat o voleu un ús de dades mòbils previsible.
+- **Wi-Fi:** Les transferències només s'executen quan esteu connectat a una xarxa Wi-Fi. Useu aquesta opció si teniu un pla de dades mòbils limitat o voleu un ús de dades mòbils previsible.
 - **Wi-Fi i dades mòbils:** Les transferències s'executen via Wi-Fi quan estigui disponible i recorren a la connexió mòbil en cas contrari. Pot usar el vostre pla de dades mòbils.
 
 ### Límit de transferència paral·lela de fitxers

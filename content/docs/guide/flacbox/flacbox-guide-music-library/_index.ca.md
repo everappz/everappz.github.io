@@ -34,7 +34,7 @@ També podeu arrossegar i deixar anar fitxers a la biblioteca a la versió Mac, 
 
 ## Continuar Reproducció
 
-Restaura la cua del reproductor d'àudio de l'última posició guardada si aquesta funció está activada als ajustos de l'aplicació. Activeu tant **Desar la cua de reproducció** com **Desar la posició de reproducció** a Configuració → Reproductor d'àudio → General per a la millor experiència. Un cop activat, apareix un botó **Continuar reproducció** a la part superior de cada carpeta, àlbum, artista, gènere i pantalla de llista de reproducció — toqueu-lo per tornar directament a la pista i posició exactes on ho vau deixar.
+Restaura la cua del reproductor d'àudio de l'última posició guardada si aquesta funció està activada als ajustos de l'aplicació. Activeu tant **Desar la cua de reproducció** com **Desar la posició de reproducció** a Configuració → Reproductor d'àudio → General per a la millor experiència. Un cop activat, apareix un botó **Continuar reproducció** a la part superior de cada carpeta, àlbum, artista, gènere i pantalla de llista de reproducció — toqueu-lo per tornar directament a la pista i posició exactes on ho vau deixar.
 
 ## Ubicacions
 
@@ -108,7 +108,7 @@ Cada cançó de la vostra biblioteca musical té un menú amb més accions, acce
 - **Mostrar al Finder** — per als fitxers importats des del vostre Mac, aquesta acció revela la carpeta on es troba el fitxer d'àudio al Mac.
 - **Obrir amb** — exporta el fitxer d'àudio a una altra app.
 - **Eliminar de l'emmagatzematge al núvol** — elimina el fitxer tant de la biblioteca musical com de l'emmagatzematge al núvol. **Aquesta acció és irreversible.**
-- **Eliminar de la biblioteca** — elimina la cançó de la vostra biblioteca musical, però el fitxer roman a l'emmagatzematge. Si la sincronització automàtica está activada i el fitxer existeix a l'emmagatzematge remot, tornarà a aparèixer a la vostra biblioteca després d'una operació de sincronització.
+- **Eliminar de la biblioteca** — elimina la cançó de la vostra biblioteca musical, però el fitxer roman a l'emmagatzematge. Si la sincronització automàtica està activada i el fitxer existeix a l'emmagatzematge remot, tornarà a aparèixer a la vostra biblioteca després d'una operació de sincronització.
 
 ### Per a Col·leccions de Cançons
 
@@ -122,7 +122,7 @@ Per a col·leccions de cançons com Àlbums, Artistes, Gèneres o Compositors, e
 - **Editar imatge** — canvia la portada de l'àlbum per a la col·lecció de cançons.
 - **Afegir a l'arxiu** — agrupa tota la col·lecció en un sol fitxer ZIP per a una còpia de seguretat o transferència fàcil (funció Premium).
 - **Exportar la llista** — exporta la col·lecció a M3U, CSV o TXT per usar-la en altres reproductors o per arxivar.
-- **Eliminar de la biblioteca** — elimina la col·lecció de cançons de la vostra biblioteca musical. Aquesta acció no elimina els fitxers reals de l'emmagatzematge. Si la sincronització automàtica está activada i els fitxers existeixen a l'emmagatzematge remot, tornaran a aparèixer a la vostra biblioteca després d'una operació de sincronització.
+- **Eliminar de la biblioteca** — elimina la col·lecció de cançons de la vostra biblioteca musical. Aquesta acció no elimina els fitxers reals de l'emmagatzematge. Si la sincronització automàtica està activada i els fitxers existeixen a l'emmagatzematge remot, tornaran a aparèixer a la vostra biblioteca després d'una operació de sincronització.
 
 ## Mode de Selecció
 
@@ -155,16 +155,16 @@ Importantment, el lector de metadades només actualitza les metadades a la vostr
 
 ### Modes Disponibles per al Lector de Metadades
 
-- **Desactivat** — el lector de metadades está apagat i es mostren noms de fitxers en lloc de dades d'etiquetes d'àudio.
-- **Cançó actual** — l'aplicació llegeix metadades només per a la cançó que s'está reproduint. Useu aquesta opció si teniu una connexió de xarxa lenta per evitar que el lector de metadades enviï moltes peticions al servidor al núvol, cosa que pot causar interrupcions de la reproducció.
+- **Desactivat** — el lector de metadades està apagat i es mostren noms de fitxers en lloc de dades d'etiquetes d'àudio.
+- **Cançó actual** — l'aplicació llegeix metadades només per a la cançó que s'està reproduint. Useu aquesta opció si teniu una connexió de xarxa lenta per evitar que el lector de metadades enviï moltes peticions al servidor al núvol, cosa que pot causar interrupcions de la reproducció.
 - **Cua de reproducció** — l'app llegeix metadades per a totes les cançons a la cua del reproductor d'àudio.
 - **Biblioteca** — l'app llegeix metadades per a totes les cançons de la biblioteca musical.
 
-Quan el commutador **Escaneig en segon pla** está activat, el lector de metadades continua treballant en mode segon pla. Tingueu en compte que si l'app consumeix molta energia durant la reproducció d'àudio, el sistema operatiu iOS pot suspendre-la.
+Quan el commutador **Escaneig en segon pla** està activat, el lector de metadades continua treballant en mode segon pla. Tingueu en compte que si l'app consumeix molta energia durant la reproducció d'àudio, el sistema operatiu iOS pot suspendre-la.
 
 Per tant, si teniu una gran col·lecció de música, és aconsellable usar la versió d'escriptori de l'aplicació per a la sincronització de metadades. Podeu usar la funció de Còpia de seguretat i restauració als ajustos de l'app per transferir la biblioteca sincronitzada de l'escriptori al mòbil.
 
-Quan l'opció **Normalitzar la codificació de les metadades** está activada, l'app normalitza automàticament la codificació de metadades per a totes les cançons de la biblioteca musical. Això corregeix problemes on la codificació de les etiquetes d'àudio está trencada (com ara després d'editar fitxers en un Windows PC) i evita que apareguin caràcters incorrectes a la informació de la pista.
+Quan l'opció **Normalitzar la codificació de les metadades** està activada, l'app normalitza automàticament la codificació de metadades per a totes les cançons de la biblioteca musical. Això corregeix problemes on la codificació de les etiquetes d'àudio està trencada (com ara després d'editar fitxers en un Windows PC) i evita que apareguin caràcters incorrectes a la informació de la pista.
 
 L'acció **Tornar a carregar metadades** marca cada fitxer de la vostra biblioteca musical com que li falten metadades, desencadenant que el lector de metadades actualitzi cada registre.
 
@@ -176,7 +176,7 @@ La sincronització de música en línia automàtica us permet afegir pistes dels
 
 Amb aquesta opció activada, l'aplicació escaneja totes les carpetes seleccionades, identifica els fitxers d'àudio compatibles i els integra perfectament a la vostra biblioteca. Podeu iniciar o aturar l'escaneig tocant **Iniciar escaneig** o **Aturar l’escaneig**.
 
-La sincronització de música en línia opera exclusivament quan l'app está en primer pla, cosa que significa que sincronitzar una biblioteca gran pot portar una mica de temps. Per accelerar el procés, deixeu l'app oberta, connecteu el dispositiu a una font d'alimentació i activeu Finestra → Evitar el bloqueig de pantalla als ajustos de l'aplicació.
+La sincronització de música en línia opera exclusivament quan l'app està en primer pla, cosa que significa que sincronitzar una biblioteca gran pot portar una mica de temps. Per accelerar el procés, deixeu l'app oberta, connecteu el dispositiu a una font d'alimentació i activeu Finestra → Evitar el bloqueig de pantalla als ajustos de l'aplicació.
 
 Alternativament, podeu realitzar la sincronització de música en línia a la versió d'escriptori de l'app i transferir la biblioteca musical a la versió iOS usant la funció Còpia de seguretat i restauració.
 
@@ -213,17 +213,17 @@ En aquesta secció, podeu configurar l'estil de la pantalla de la biblioteca mus
 Aquí podeu configurar com l'aplicació carrega i emmagatzema les portades d'àlbum.
 
 - **Tipus de xarxa** — trieu Wi-Fi o Wi-Fi i dades mòbils per a les descàrregues de portades.
-- **Carregar portades d'àlbums per a fitxers en línia** — quan está activat, es carreguen les portades d'àlbum incrustades per als fitxers emmagatzemats al núvol. Pot usar dades de xarxa addicionals.
-- **Cercar a la carpeta** — quan está activat, si una pista no té portada incrustada, l'app busca imatges JPEG o PNG a la mateixa carpeta i les usa com a portada d'àlbum.
+- **Carregar portades d'àlbums per a fitxers en línia** — quan està activat, es carreguen les portades d'àlbum incrustades per als fitxers emmagatzemats al núvol. Pot usar dades de xarxa addicionals.
+- **Cercar a la carpeta** — quan està activat, si una pista no té portada incrustada, l'app busca imatges JPEG o PNG a la mateixa carpeta i les usa com a portada d'àlbum.
 - **Qualitat** — trieu la qualitat de les portades d'àlbum emmagatzemades al vostre dispositiu.
 - **Mostrar en carpeta** — obre la carpeta on s'emmagatzemen les portades d'àlbum a la memòria cau perquè pugueu gestionar-les o fer-ne còpies de seguretat.
 - **Eliminar tot** — elimina les portades d'àlbum de la memòria cau per alliberar espai d'emmagatzematge i forçar l'app a tornar-les a carregar per demanda.
 
-Per defecte, l'app comprova si hi ha portades d'àlbum incrustades a les vostres pistes i les mostra si estan disponibles. Si no hi ha portades incrustades i l'opció **Cercar a la carpeta** está activada, l'app comprova la carpeta contenidora per a imatges JPEG o PNG i les usa com a portada d'àlbum per a totes les pistes d'aquella carpeta.
+Per defecte, l'app comprova si hi ha portades d'àlbum incrustades a les vostres pistes i les mostra si estan disponibles. Si no hi ha portades incrustades i l'opció **Cercar a la carpeta** està activada, l'app comprova la carpeta contenidora per a imatges JPEG o PNG i les usa com a portada d'àlbum per a totes les pistes d'aquella carpeta.
 
 ### Llistes de reproducció
 
-Podeu activar l'opció d'afegir la mateixa cançó a una llista de reproducció dues vegades. Per defecte, aquesta opció está desactivada.
+Podeu activar l'opció d'afegir la mateixa cançó a una llista de reproducció dues vegades. Per defecte, aquesta opció està desactivada.
 
 ### Recents
 
@@ -237,7 +237,7 @@ Podeu gestionar la vostra llista de cançons reproduïdes recentment.
 
 Podeu gestionar la llista de les vostres cançons favorites.
 
-- **Edició simultània** — quan está activat, afegir una cançó als favorits l'afegeix tant a la biblioteca musical com a la secció de fitxers alhora.
+- **Edició simultània** — quan està activat, afegir una cançó als favorits l'afegeix tant a la biblioteca musical com a la secció de fitxers alhora.
 - **Eliminar llista** — elimina tota la llista de cançons favorites.
 - **Exportar la llista** — similar a Recents, exporta la llista de favorits a M3U, CSV o TXT.
 

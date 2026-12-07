@@ -332,7 +332,7 @@ Everdisk fa que el vostre dispositiu aparegui com una unitat de xarxa normal per
 - A <strong>Windows</strong>, assigneu una unitat de xarxa amb la mateixa adreça WebDAV.<br>
 - A <strong>Linux</strong>, connecteu-vos a l'adreça WebDAV des del vostre gestor d'arxius.<br><br>
 
-Un cop connectats, podeu arrossegar i deixar anar en totes dues direccions: copieu arxius de l'ordinador al vostre dispositiu, o recupereu-los. També podeu obrir l'enllaç HTTP a qualsevol navegador web si preferiu no muntar una unitat.
+Un cop connectat, podeu arrossegar i deixar anar en totes dues direccions: copieu arxius de l'ordinador al vostre dispositiu, o recupereu-los. També podeu obrir l'enllaç HTTP a qualsevol navegador web si preferiu no muntar una unitat.
 {{% /ls-details %}}
 
 {{% ls-details title="Puc fer servir SMB i xifrar la connexió?" closed="true" %}}
@@ -362,7 +362,7 @@ Com que no depèn d'una xarxa sense fils, això continua funcionant en un avió,
 {{% ls-details title="A què em puc connectar amb Everdisk?" closed="true" %}}
 Everdisk també és un client per a altres dispositius de la vostra xarxa. Podeu trobar i connectar-vos a servidors <strong>DLNA</strong>, <strong>WebDAV</strong>, <strong>FTP</strong>, <strong>SFTP</strong> i <strong>SMB</strong>, inclosos Macs, PC amb Windows, màquines Linux, dispositius NAS i servidors multimèdia.<br><br>
 
-Un cop connectats, podeu explorar les seves carpetes, reproduir àudio i vídeo, baixar arxius, i crear carpetes, pujar, canviar de nom, moure o eliminar quan el servidor ho permeti.
+Un cop connectat, podeu explorar les seves carpetes, reproduir àudio i vídeo, baixar arxius, i crear carpetes, pujar, canviar de nom, moure o eliminar quan el servidor ho permeti.
 {{% /ls-details %}}
 
 {{% ls-details title="Puc escanejar documents i treballar amb PDF?" closed="true" %}}
@@ -382,7 +382,7 @@ A més, Everdisk inclou un conjunt complet d'<strong>Eines de PDF</strong>, que 
 {{% ls-details title="Everdisk és privat i segur?" closed="true" %}}
 Tot es queda a la vostra xarxa local i mai no toca internet, de manera que els vostres arxius no surten mai de casa. No hi ha comptes ni núvol pel mig.<br><br>
 
-Podeu protegir l'accés amb un usuari i contrasenya perquè els dispositius connectats hagin d'introduir les mateixes dades abans de poder veure els vostres arxius, i podeu bloquejar qualsevol dispositiu de la vostra xarxa amb un sol toc. Per a la màxima privadesa, activeu la compartició només mentre estigueu connectats a una xarxa Wi-Fi que coneguis i en què confieu.
+Podeu protegir l'accés amb un usuari i contrasenya perquè els dispositius connectats hagin d'introduir les mateixes dades abans de poder veure els vostres arxius, i podeu bloquejar qualsevol dispositiu de la vostra xarxa amb un sol toc. Per a la màxima privadesa, activeu la compartició només mentre estigueu connectat a una xarxa Wi-Fi que coneixeu i en què confieu.
 {{% /ls-details %}}
 
 {{% ls-details title="Què puc fer amb el gestor d'arxius?" closed="true" %}}

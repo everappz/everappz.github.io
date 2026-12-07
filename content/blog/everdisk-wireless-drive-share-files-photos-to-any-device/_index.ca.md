@@ -150,7 +150,7 @@ Poseu el vostre televisor o reproductor multimèdia i el vostre dispositiu a la 
 {{% /ls-details %}}
 
 {{% ls-details title="Com connecto Everdisk des del meu Mac o PC?" closed="true" %}}
-Everdisk fa que el vostre dispositiu aparegui com una unitat de xarxa normal mitjançant WebDAV. En un Mac, obriu el Finder i trieu Anar, i després Connecta't al servidor, i introduïu l'adreça WebDAV que es mostra a l'aplicació. A Windows, mapegeu una unitat de xarxa fent servir la mateixa adreça. A Linux, connecteu-vos a l'adreça WebDAV des del vostre gestor de fitxers. Un cop connectats, podeu arrossegar i deixar anar en tots dos sentits. Si preferiu no muntar una unitat, només heu d'obrir l'enllaç HTTP en qualsevol navegador web.
+Everdisk fa que el vostre dispositiu aparegui com una unitat de xarxa normal mitjançant WebDAV. En un Mac, obriu el Finder i trieu Anar, i després Connecta't al servidor, i introduïu l'adreça WebDAV que es mostra a l'aplicació. A Windows, mapegeu una unitat de xarxa fent servir la mateixa adreça. A Linux, connecteu-vos a l'adreça WebDAV des del vostre gestor de fitxers. Un cop connectat, podeu arrossegar i deixar anar en tots dos sentits. Si preferiu no muntar una unitat, només heu d'obrir l'enllaç HTTP en qualsevol navegador web.
 {{% /ls-details %}}
 
 {{% ls-details title="Puc transferir fitxers sense Wi-Fi?" closed="true" %}}
@@ -170,7 +170,7 @@ Sí. Everdisk pot escanejar documents en paper amb la vostra càmera. Troba les 
 {{% /ls-details %}}
 
 {{% ls-details title="Everdisk és privat i segur?" closed="true" %}}
-Sí. Tot es queda a la vostra xarxa local i mai no arriba a internet, així que els vostres fitxers mai no surten de casa. Sense comptes ni núvol pel mig. Podeu protegir l'accés amb un nom d'usuari i una contrasenya perquè els dispositius connectats hagin d'introduir les mateixes dades abans de poder veure els vostres fitxers, i podeu bloquejar qualsevol dispositiu amb un sol toc. Per a la millor privadesa, activeu la compartició només mentre estigueu connectats a una xarxa Wi-Fi que coneixeu i en què confieu.
+Sí. Tot es queda a la vostra xarxa local i mai no arriba a internet, així que els vostres fitxers mai no surten de casa. Sense comptes ni núvol pel mig. Podeu protegir l'accés amb un nom d'usuari i una contrasenya perquè els dispositius connectats hagin d'introduir les mateixes dades abans de poder veure els vostres fitxers, i podeu bloquejar qualsevol dispositiu amb un sol toc. Per a la millor privadesa, activeu la compartició només mentre estigueu connectat a una xarxa Wi-Fi que coneixeu i en què confieu.
 {{% /ls-details %}}
 
 {{% ls-details title="En quins dispositius funciona Everdisk?" closed="true" %}}

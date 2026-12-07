@@ -162,7 +162,7 @@ Per ajustar la posició de la pista en una llista de reproducció amb VoiceOver:
 1. Obriu una llista de reproducció i toqueu el botó "Més".
 2. Seleccioneu "Canviar l'ordre de les cançons". La vista canviarà al mode d'edició.
 3. Toqueu la icona de l'indicador de reordenació prop del títol de la pista per donar-li enfocament.
-4. Toqueu dues vegades ràpidament la icona de l'indicador de reordenació. Al segon toc, no allibereu el dit: manteniu-lo fins que sentiu un so que indica que la cel·la está llesta per moure's.
+4. Toqueu dues vegades ràpidament la icona de l'indicador de reordenació. Al segon toc, no allibereu el dit: manteniu-lo fins que sentiu un so que indica que la cel·la està llesta per moure's.
 5. Ara podeu moure la cel·la a una nova posició.
 
 Els altres components funcionen com s'esperava, utilitzant els patrons de VoiceOver proporcionats pel sistema.

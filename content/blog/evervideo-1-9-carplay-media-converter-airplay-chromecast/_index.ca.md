@@ -17,7 +17,7 @@ authors:
 **En resum:** [Evervideo 1.9](/products/evervideo) és una de les actualitzacions més grans que hem publicat mai per al reproductor de vídeo per a iPhone, iPad i Mac.
 
 - **Apple CarPlay** - navegueu per la vostra biblioteca, els vostres fitxers i l'emmagatzematge al núvol a la pantalla del cotxe.
-- **Vídeo a CarPlay** - als cotxes compatibles amb vídeo AirPlay, mireu vídeos a la pantalla del cotxe mentre esteu aparcats. MKV, WebM, AVI i altres formats es converteixen al vol, de manera que qualsevol vídeo del vostre iPhone s'hi pot reproduir.
+- **Vídeo a CarPlay** - als cotxes compatibles amb vídeo AirPlay, mireu vídeos a la pantalla del cotxe mentre esteu aparcat. MKV, WebM, AVI i altres formats es converteixen al vol, de manera que qualsevol vídeo del vostre iPhone s'hi pot reproduir.
 - **AirPlay i Chromecast per a gairebé qualsevol vídeo** - MKV, AVI, WebM, HEVC, AV1, DTS i altres formats es converteixen al vol mentre mireu.
 - **Selecció de pistes i equalitzador durant la transmissió** - trieu la pista d'àudio i de vídeo i feu servir l'equalitzador amb AirPlay i Chromecast.
 - **Convertidor multimèdia** - convertiu vídeos, extraieu l'àudio, creeu GIF i exporteu vídeos de Fotos i iTunes.
@@ -47,7 +47,7 @@ L'àudio de qualsevol vídeo sona pels altaveus del cotxe, ideal per a enregistr
 
 ### Mireu vídeos a la pantalla del cotxe
 
-Als cotxes compatibles amb **vídeo AirPlay**, també podeu mirar vídeos a la pantalla del cotxe mentre esteu aparcats, i Evervideo converteix els vídeos al vol perquè s'hi puguin reproduir.
+Als cotxes compatibles amb **vídeo AirPlay**, també podeu mirar vídeos a la pantalla del cotxe mentre esteu aparcat, i Evervideo converteix els vídeos al vol perquè s'hi puguin reproduir.
 
 Així és com funciona. A CarPlay, el vídeo arriba a la pantalla del cotxe a través d'AirPlay, de manera que quan l'iPhone es connecta a CarPlay, Evervideo passa la reproducció al seu motor AirPlay. Els vídeos que el cotxe pot mostrar directament (MP4, MOV i M4V amb H.264 o HEVC) s'obren en mode vídeo immediatament. Altres vídeos desats a l'iPhone, com ara fitxers MKV, WebM o AVI, es converteixen al vol amb el mateix motor que fa la transcodificació per a AirPlay. Els vídeos que no es poden mostrar a la pantalla del cotxe continuen sonant com a àudio. Quan CarPlay es desconnecta, Evervideo torna al motor de reproducció que heu triat a la configuració.
 
@@ -294,7 +294,7 @@ Sí. A partir d'Evervideo 1.9 podeu navegar per la biblioteca multimèdia, els f
 {{% /ls-details %}}
 
 {{% ls-details title="Puc mirar vídeos a la pantalla de CarPlay?" closed="true" %}}
-Només als cotxes que admeten vídeo AirPlay a la pantalla, amb iOS 26.4 o posterior. En aquests cotxes, Evervideo mostra directament els vídeos MP4, MOV i M4V, i converteix al vol els vídeos MKV, WebM, AVI i altres desats a l'iPhone, amb la configuració de transcodificació d'AirPlay (resolució, límit de 30 fps, HDR a SDR, qualitat de l'àudio). Per seguretat, feu servir el vídeo només quan estigueu aparcats. En altres cotxes, Evervideo reprodueix l'àudio dels vostres vídeos pels altaveus del cotxe.
+Només als cotxes que admeten vídeo AirPlay a la pantalla, amb iOS 26.4 o posterior. En aquests cotxes, Evervideo mostra directament els vídeos MP4, MOV i M4V, i converteix al vol els vídeos MKV, WebM, AVI i altres desats a l'iPhone, amb la configuració de transcodificació d'AirPlay (resolució, límit de 30 fps, HDR a SDR, qualitat de l'àudio). Per seguretat, feu servir el vídeo només quan estigueu aparcat. En altres cotxes, Evervideo reprodueix l'àudio dels vostres vídeos pels altaveus del cotxe.
 {{% /ls-details %}}
 
 {{% ls-details title="Com reprodueixo fitxers MKV a l'Apple TV des de l'iPhone?" closed="true" %}}

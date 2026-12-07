@@ -16,9 +16,9 @@ En el món actual, la música és una gran part de les nostres vides, i tenir le
 
 El vostre iPhone pot accedir a tota una biblioteca de cançons emmagatzemades al núvol. Tant si teniu llistes de reproducció curosament organitzades com una barreja de cançons diferents, aquesta guia us mostrarà com utilitzar iCloud Drive per convertir el vostre iPhone en un reproductor de música portàtil.
 
-Us explicarem com reproduir música en streaming des d'iCloud Drive, amb passos fàcils i consells per fer el procés fluid. Tant si esteu familiaritzats amb iCloud Drive com si sou nous, al final d'aquesta guia sabreu com reproduir les vostres cançons preferides des del núvol al vostre iPhone.
+Us explicarem com reproduir música en streaming des d'iCloud Drive, amb passos fàcils i consells per fer el procés fluid. Tant si esteu familiaritzat amb iCloud Drive com si sou nou, al final d'aquesta guia sabreu com reproduir les vostres cançons preferides des del núvol al vostre iPhone.
 
-Així doncs, si esteu preparats per gaudir de la comoditat de reproduir música en streaming des del vostre iPhone, comencem!
+Així doncs, si esteu preparat per gaudir de la comoditat de reproduir música en streaming des del vostre iPhone, comencem!
 
 ## Primers passos: Instal·lació de les aplicacions necessàries
 
@@ -36,7 +36,7 @@ Abans de poder començar a gaudir de la vostra música d'iCloud Drive al vostre 
 
 {{< ls-app-details ids="1564384601, 1594027432" notes="false" >}}
 
-Un cop hàgiu instal·lat l'aplicació al vostre iPhone o Mac, estareu llestos per continuar.
+Un cop hàgiu instal·lat l'aplicació al vostre iPhone o Mac, estareu llest per continuar.
 
 ## Pujar música a iCloud Drive
 
@@ -203,7 +203,7 @@ De vegades, pot ser que tingueu problemes en reproduir música en streaming des 
 
 Amb el vostre iCloud Drive i l'aplicació adequada, el vostre iPhone i Mac poden convertir-se en els vostres centres de música preferits, permetent-vos gaudir de la vostra col·lecció curosament seleccionada en qualsevol moment i lloc. A més, amb la comoditat afegida de les llistes de reproducció i les funcions d'organització, podeu redescorir les vostres cançons preferides com mai abans.
 
-Així doncs, tant si sou usuaris de llarga data d'iCloud Drive com si sou nous en les seves capacitats, aquesta guia us ha equipat per desbloquejar el món de comoditat i reproduir sense esforç les vostres melodies preferides als vostres dispositius Apple. El vostre viatge musical personal us espera al núvol, llest perquè l'exploreu i en gaudiu!
+Així doncs, tant si sou usuari de llarga data d'iCloud Drive com si sou nou en les seves capacitats, aquesta guia us ha equipat per desbloquejar el món de comoditat i reproduir sense esforç les vostres melodies preferides als vostres dispositius Apple. El vostre viatge musical personal us espera al núvol, llest perquè l'exploreu i en gaudiu!
 
 Ara, endavant, comenceu a reproduir en streaming i deixeu que soni la música!
 

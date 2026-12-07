@@ -28,7 +28,7 @@ Obriu el menú de més accions (•••) a la part superior d'una carpeta, o e
 - **Canvia el nom**: canvia el nom d'un arxiu o d'una carpeta.
 - **Mou**: trasllada elements a una altra carpeta.
 - **Copia**: duplica elements en una altra carpeta.
-- **Puja**: envia elements a un dispositiu al qual esteu connectats a la pestanya Dispositius.
+- **Puja**: envia elements a un dispositiu al qual esteu connectat a la pestanya Dispositius.
 - **Obre amb**: passa un arxiu a una altra app mitjançant el full de compartició del sistema.
 - **Suprimeix**: treu elements. Per defecte, els elements eliminats van a una paperera recuperable; podeu activar l'eliminació immediata a Configuració (consulteu [Accés i privadesa](/docs/guide/everdisk/everdisk-guide-access)).
 - **Informació**: obre la pantalla d'informació de l'arxiu (vegeu-ho més avall).

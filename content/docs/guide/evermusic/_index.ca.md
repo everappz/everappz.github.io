@@ -64,7 +64,7 @@ Si escolteu audiollibres, pòdcasts o conferències gravades, Evermusic és perf
 
 ### Funciona a tot arreu
 
-No esteu limitats al vostre telèfon o tauleta. Evermusic també funciona amb Apple CarPlay (només iOS, optimitzat per a la interfície del cotxe), AirPlay 2 (streaming a múltiples altaveus simultàniament), Google Cast / Chromecast, ginys de pantalla de bloqueig, controls de Now Playing, scrobbling de Last.fm (envia automàticament les estadístiques de reproducció al vostre compte de Last.fm) i dreceres de teclat de Mac. Tant si sou a casa, al cotxe o de viatge, la vostra música sempre us acompanya.
+No esteu limitat al vostre telèfon o tauleta. Evermusic també funciona amb Apple CarPlay (només iOS, optimitzat per a la interfície del cotxe), AirPlay 2 (streaming a múltiples altaveus simultàniament), Google Cast / Chromecast, ginys de pantalla de bloqueig, controls de Now Playing, scrobbling de Last.fm (envia automàticament les estadístiques de reproducció al vostre compte de Last.fm) i dreceres de teclat de Mac. Tant si sou a casa, al cotxe o de viatge, la vostra música sempre us acompanya.
 
 ### Primers passos amb Evermusic
 

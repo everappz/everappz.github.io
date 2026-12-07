@@ -432,7 +432,7 @@ Evervideo usa un codi d'accés numèric fix de 4 dígits. El codi d'accés imped
 {{% ls-details title="Com puc activar els widgets d'Evervideo a la pantalla d'inici o la pantalla de bloqueig del meu iPhone?" closed="true" %}}
 **Activeu les actualitzacions de widgets a Configuració → Widgets, a continuació manteniu premuda la pantalla d'inici o la pantalla de bloqueig, toqueu '+', cerqueu 'Evervideo' i trieu una mida de widget.**<br><br>
 
-El widget mostra el vídeo en reproducció actual amb el títol, el pòster i els controls bàsics. Com que les actualitzacions del widget usen una petita quantitat d'energia, el commutador **Activar ginys** está desactivat per defecte: activeu-lo només si useu activament els widgets. Els widgets funcionen a la pantalla d'inici i la pantalla de bloqueig d'iPhone i iPad, i a macOS al Centre de notificacions.
+El widget mostra el vídeo en reproducció actual amb el títol, el pòster i els controls bàsics. Com que les actualitzacions del widget usen una petita quantitat d'energia, el commutador **Activar ginys** està desactivat per defecte: activeu-lo només si useu activament els widgets. Els widgets funcionen a la pantalla d'inici i la pantalla de bloqueig d'iPhone i iPad, i a macOS al Centre de notificacions.
 {{% /ls-details %}}
 
 {{% ls-details title="Com puc compartir Evervideo Premium amb la meva família?" closed="true" %}}

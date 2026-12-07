@@ -81,7 +81,7 @@ Si us plau, utilitzeu el gestor de fitxers d'Evermusic per pujar les vostres can
 
 ## Conclusió
 
-Si alguna vegada heu somiat amb tenir tota la vostra biblioteca musical, fins a 8 TB, directament al vostre iPhone, ara ho podeu fer realitat! Amb WD My Cloud Home i l'aplicació Evermusic, podeu reproduir en streaming o descarregar tota la vostra col·lecció sense esforç, sense necessitat de subscripcions ni quotes mensuals. La configuració és ràpida, i un cop connectats, gaudireu de reproducció d'alta qualitat, control total sobre els vostres fitxers i fins i tot configuracions personalitzades com un equalitzador.
+Si alguna vegada heu somiat amb tenir tota la vostra biblioteca musical, fins a 8 TB, directament al vostre iPhone, ara ho podeu fer realitat! Amb WD My Cloud Home i l'aplicació Evermusic, podeu reproduir en streaming o descarregar tota la vostra col·lecció sense esforç, sense necessitat de subscripcions ni quotes mensuals. La configuració és ràpida, i un cop connectat, gaudireu de reproducció d'alta qualitat, control total sobre els vostres fitxers i fins i tot configuracions personalitzades com un equalitzador.
 
 Gràcies per explorar aquesta guia -- ara, submergiu-vos en la vostra col·lecció musical personal des de qualsevol lloc, en qualsevol moment, amb Evermusic i WD My Cloud. Gaudiu de la llibertat de la vostra pròpia biblioteca musical, sense complicacions!
 

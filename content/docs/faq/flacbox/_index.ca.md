@@ -437,7 +437,7 @@ La còpia de seguretat conté les entrades de la vostra biblioteca de música, l
 {{% ls-details title="Com comparteixo Flacbox Premium amb la meva família?" closed="true" %}}
 **Tots els plans de Flacbox Premium — de per vida, mensual i anual — funcionen amb Apple Family Sharing, de manera que qualsevol membre del vostre grup familiar pot instal·lar Flacbox i usar Premium sense cap cost addicional.**<br><br>
 
-Configureu Family Sharing a iOS / macOS **Configuració → Família** i demaneu a cada membre de la família que instal·li Flacbox des de l'App Store i l'executi una vegada mentre estigueu connectats al vostre propi Apple ID. Premium es reconeix automàticament en un minut. El mateix pla es comparteix entre iPhone, iPad i Mac per a cada membre de la família.
+Configureu Family Sharing a iOS / macOS **Configuració → Família** i demaneu a cada membre de la família que instal·li Flacbox des de l'App Store i l'executi una vegada mentre estigui connectat al seu propi Apple ID. Premium es reconeix automàticament en un minut. El mateix pla es comparteix entre iPhone, iPad i Mac per a cada membre de la família.
 {{% /ls-details %}}
 
 {{% ls-details title="Com cancel·lo la meva subscripció a Flacbox Premium?" closed="true" %}}
@@ -511,7 +511,7 @@ Flacbox reprodueix fitxers directament des de la unitat sense copiar-los a l'emm
 {{% ls-details title="Per què la meva música al núvol no se sincronitza a Flacbox?" closed="true" %}}
 **La majoria de problemes de sincronització es deuen a un token d'autenticació caducat, l'execució de l'aplicació en segon pla o cap connexió a Internet activa — obriu Connexions, torneu a autoritzar el servei i executeu la sincronització manualment des de Configuració → Biblioteca → Escaneig de l’emmagatzematge al núvol.**<br><br>
 
-La sincronització en línia s'executa únicament quan l'aplicació está en primer pla, de manera que sincronitzar una biblioteca gran pot trigar una estona. Per accelerar-la, mantingueu Flacbox obert, connecteu el dispositiu a l'alimentació i activeu **Configuració → Finestra → Evitar el bloqueig de pantalla**. Per a biblioteques molt grans, executeu la sincronització a la versió d'escriptori de l'aplicació i transferiu el resultat a iOS usant **Còpia de seguretat i restauració**.
+La sincronització en línia s'executa únicament quan l'aplicació està en primer pla, de manera que sincronitzar una biblioteca gran pot trigar una estona. Per accelerar-la, mantingueu Flacbox obert, connecteu el dispositiu a l'alimentació i activeu **Configuració → Finestra → Evitar el bloqueig de pantalla**. Per a biblioteques molt grans, executeu la sincronització a la versió d'escriptori de l'aplicació i transferiu el resultat a iOS usant **Còpia de seguretat i restauració**.
 {{% /ls-details %}}
 
 {{% ls-details title="Com contacto amb el suport de Flacbox?" closed="true" %}}

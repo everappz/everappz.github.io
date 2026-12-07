@@ -15,7 +15,7 @@ A l'era digital, els serveis de streaming han canviat la manera com escoltem mú
 
 Aquestes estimades melodies locals tenen un significat personal i nostàlgia. Afortunadament, reproduir aquesta música al vostre iPhone i Mac encara és possible i agradable. Tant si voleu reviure records com gaudir de la vostra col·lecció única sense connexió, aquesta guia us mostrarà com fer-ho.    
 
-Explorarem mètodes i eines per reproduir sense problemes la vostra música local als vostres dispositius Apple, convertint-los en sales de concerts personals per a les vostres melodies preferides. Si esteu preparats per desbloquejar el potencial del vostre iPhone i Mac per a la vostra música local, comencem aquest viatge musical junts!
+Explorarem mètodes i eines per reproduir sense problemes la vostra música local als vostres dispositius Apple, convertint-los en sales de concerts personals per a les vostres melodies preferides. Si esteu preparat per desbloquejar el potencial del vostre iPhone i Mac per a la vostra música local, comencem aquest viatge musical junts!
 
 {{< figure src="/docs/howto/how-to-play-local-music-stored-on-your-iphone-or-mac/21260c_fdc1e0845775498e844fbfafd92f9453~mv2.png" alt="evermusic on the app store" width="400" >}}
 

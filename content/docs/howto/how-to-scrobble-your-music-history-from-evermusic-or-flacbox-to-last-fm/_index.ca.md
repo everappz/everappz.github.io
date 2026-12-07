@@ -36,7 +36,7 @@ readingTime: 2
 
 1. **Obriu** Evermusic o Flacbox i obriu **Configuració**.
 2. **Desplaceu-vos** fins a la secció **Preferències de l'aplicació** i toqueu **Last.fm**.
-3. **Introduïu** el vostre nom d'usuari i contrasenya de **Last.fm**, després toqueu **Connectar**. Estigueu tranquils, l'aplicació no emmagatzema el vostre nom d'usuari ni contrasenya; desa de forma segura un token d'accés al clauer del dispositiu. Aquest token s'utilitza per actualitzar el vostre historial d'escolta mitjançant l'API oficial de Last.fm a través d'una connexió segura.
+3. **Introduïu** el vostre nom d'usuari i contrasenya de **Last.fm**, després toqueu **Connectar**. Estigueu tranquil, l'aplicació no emmagatzema el vostre nom d'usuari ni contrasenya; desa de forma segura un token d'accés al clauer del dispositiu. Aquest token s'utilitza per actualitzar el vostre historial d'escolta mitjançant l'API oficial de Last.fm a través d'una connexió segura.
 
 ![Com activar Last.fm](/docs/howto/how-to-scrobble-your-music-history-from-evermusic-or-flacbox-to-last-fm/21260c_385ba38d08f14c7d9f076baced4b8b65~mv2.png)
 

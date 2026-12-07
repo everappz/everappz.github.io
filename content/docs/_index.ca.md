@@ -10,7 +10,7 @@ title: 'Documentació'
 
 Aquesta secció inclou documentació útil per a totes les aplicacions d'Everappz — incloent instruccions de configuració, descripció de funcionalitats i consells avançats.
 
-Si sou nous o voleu aprendre més, les nostres guies i preguntes freqüents són un bon lloc per començar.
+Si sou nou o voleu aprendre més, les nostres guies i preguntes freqüents són un bon lloc per començar.
 
 ## Comenceu
 

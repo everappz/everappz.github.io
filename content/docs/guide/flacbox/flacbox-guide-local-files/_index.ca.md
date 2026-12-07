@@ -166,7 +166,7 @@ Per a cada fitxer o carpeta de l'app, hi ha disponibles diverses accions accessi
 
 ## Carpetes sense connexió
 
-El mode offline és una funció pràctica que us permet accedir a la vostra música preferida fins i tot quan no esteu connectats a Internet. Quan activeu el mode offline per a qualsevol àlbum, artista, llista de reproducció, gènere o carpeta remota, tots els fitxers d'aquella col·lecció es descarreguen automàticament al vostre dispositiu per a reproducció offline. Podeu accedir convenientment a aquests fitxers a la secció **Carpetes sense connexió** de l'app.
+El mode offline és una funció pràctica que us permet accedir a la vostra música preferida fins i tot quan no esteu connectat a Internet. Quan activeu el mode offline per a qualsevol àlbum, artista, llista de reproducció, gènere o carpeta remota, tots els fitxers d'aquella col·lecció es descarreguen automàticament al vostre dispositiu per a reproducció offline. Podeu accedir convenientment a aquests fitxers a la secció **Carpetes sense connexió** de l'app.
 
 El que és fins i tot més convenient és que quan afegiu nous fitxers al servidor remot a la carpeta que heu marcat per a ús offline, aquelles noves incorporacions també es descarreguen automàticament al vostre dispositiu. Això garanteix que tingueu la música més recent llesta per gaudir-ne offline — perfecta per a viatges, vols o desplaçaments entre xarxes Wi-Fi.
 

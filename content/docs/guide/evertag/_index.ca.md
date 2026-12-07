@@ -48,7 +48,7 @@ Transferiu fitxers d'àudio al vostre dispositiu fàcilment utilitzant un navega
 
 ## Seguretat de dades
 
-Podeu estar tranquils sabent que les vostres dades estan segures. Evertag us permet establir una contrasenya per a l'aplicació, afegint una capa addicional de protecció a la vostra col·lecció musical.
+Podeu estar tranquil sabent que les vostres dades estan segures. Evertag us permet establir una contrasenya per a l'aplicació, afegint una capa addicional de protecció a la vostra col·lecció musical.
 
 ## Introducció a Evertag
 

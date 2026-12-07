@@ -169,7 +169,7 @@ El vostre iPhone és el servidor, i iOS posa en pausa les apps que estan massa e
 {{% /ls-details %}}
 
 {{% ls-details title="SMB, WebDAV o FTP, quin hauria de fer servir?" closed="true" %}}
-Feu servir SMB quan voleu que el telèfon es comporti com una unitat de xarxa de debò en un Mac, un altre iPhone, Linux o un NAS, i quan voleu xifratge. Feu servir WebDAV quan voleu una unitat de xarxa que també funcioni bé des de Windows. Feu servir FTP per a la compatibilitat més àmplia amb dispositius i apps antics. Everdisk pot fer-los funcionar tots alhora, així que no quedeu lligats a cap.
+Feu servir SMB quan voleu que el telèfon es comporti com una unitat de xarxa de debò en un Mac, un altre iPhone, Linux o un NAS, i quan voleu xifratge. Feu servir WebDAV quan voleu una unitat de xarxa que també funcioni bé des de Windows. Feu servir FTP per a la compatibilitat més àmplia amb dispositius i apps antics. Everdisk pot fer-los funcionar tots alhora, així que no quedeu lligat a cap.
 {{% /ls-details %}}
 
 {{% ls-details title="Everdisk és gratis?" closed="true" %}}
